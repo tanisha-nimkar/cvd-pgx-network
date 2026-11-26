@@ -304,3 +304,11 @@ formal_status: READY FOR WEEK 13 MANUSCRIPT DRAFTING
   1. Enforced true lexicographical max-min objective function over cohort-and-gene recommendation concordance.
   2. Locked SAS Pareto frontier (k=1 to k=8) and clinical baselines (AMP Tier 1/2 + statin proxies).
   3. Confirmed 100% LOCO Jaccard stability across GIH, ITU, PJL, BEB, and STU.
+
+## Decision #11: Stage 3 Closeout, Protocol Benchmarks & Phase-Loss Impact
+- **Date:** 2026-11-26
+- **Status:** Resolved
+- **Decision:**
+  1. Confirmed that Frontier k=4 achieves 100% clinical parity with AMP Tier 1 + statin proxies while reducing marker count from 5 to 4.
+  2. Documented the 9.00% SLCO1B1 phenotype shift under phase loss in South Asians vs 1.99% in Europeans.
+  3. Locked all Stage 3 results for master workflow automation.
