@@ -1,0 +1,7 @@
+Superpopulation	Gene	N_Samples	Diplotype_Exact_Match	Diplotype_Discordant	Diplotype_Concordance_Pct	Phenotype_Exact_Match	Phenotype_Discordant	Phenotype_Concordance_Pct	Mean_M1_MA_Candidates	Mean_M2_MA_Candidates
+EUR	ABCG2	503	503	0	100.0	503	0	100.0	1.0	1.0
+EUR	CYP2C19	503	503	0	100.0	503	0	100.0	53.71	7.21
+EUR	SLCO1B1	503	432	71	85.88	432	71	85.88	1.5	1.0
+SAS	ABCG2	489	489	0	100.0	489	0	100.0	1.0	1.0
+SAS	CYP2C19	489	489	0	100.0	489	0	100.0	29.78	4.81
+SAS	SLCO1B1	489	170	319	34.76	180	309	36.81	4.17	0.98

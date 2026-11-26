@@ -278,3 +278,12 @@ p1_output_collision_resolution: variants_annotated_week3_backup.csv separated fr
 fresh_clone_test: PASSED (10/10 top candidate variants reproduced; byte identity on core tables; Monte Carlo tolerance documented)
 publication_figures_audited: verified against underlying data tables with zero data leakage
 formal_status: READY FOR WEEK 13 MANUSCRIPT DRAFTING
+
+## Decision #8: Extension Stage 1 Implementation & Primary Callset Selection
+- **Date:** 2026-11-26
+- **Status:** Resolved
+- **Decision:**
+  1. Branched dedicated extension under `extension/pgx-compression`.
+  2. Confirmed 1000G 30× phased VCFs contain FORMAT=GT only. QC protocol adapted to enforce variant-level FILTER=PASS and coordinate-level GRCh38 strict accessibility mask auditing (Gate V2).
+  3. Formally adopted **Mode 2 (Regionally Mask-Verified Reference)** as the primary truth callset for all downstream CPIC co-occurrence and compression experiments. Mode 1 (Strict No-Call) is retained strictly as an empirical sensitivity benchmark demonstrating the failure of variant-only VCFs.
+  4. Verified complete-case denominator sizes: SAS N=489 (GIH: 103, ITU: 102, PJL: 96, BEB: 86, STU: 102); EUR N=503.

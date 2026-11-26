@@ -1,0 +1,22 @@
+name: cvd-pgx-ext
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - pandas
+  - numpy
+  - scipy
+  - pyyaml
+  - matplotlib
+  - seaborn
+  - snakemake-minimal
+  - bcftools>=1.18
+  - samtools
+  - htslib
+  - bedtools
+  - openjdk=17
+  - wget
+  - curl

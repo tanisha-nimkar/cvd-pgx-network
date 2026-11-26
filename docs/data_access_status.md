@@ -61,3 +61,9 @@ For each resource, record:
 - Any authentication requirement
 
 No API keys, passwords, or access tokens should ever be committed to GitHub.
+
+## Extension Datasets (Updated 2026-11-26)
+- **1000 Genomes 30× GRCh38 Phased Remote VCFs:** Fully accessible via HTTP slicing.
+- **1000 Genomes Canonical Unrelated Panel (2,504):** Downloaded and verified.
+- **GRCh38 Strict Accessibility Mask:** Downloaded and verified.
+- **PharmCAT v3.4.0 Core Positions & FASTA:** Downloaded, indexed, and operational.

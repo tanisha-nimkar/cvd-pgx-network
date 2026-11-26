@@ -1,0 +1,391 @@
+SampleID	Superpopulation	Population	Gene	M1_Diplotype	M1_Phenotype	M1_MA_Count	M2_Diplotype	M2_Phenotype	M2_MA_Count	Diplotype_Match	Phenotype_Match
+HG00097	EUR	GBR	SLCO1B1	*5/*37 OR *5/*42 OR *5/*52 OR *5/*56	Decreased Function / Possible Decreased Function /   /	4	*5/*37	Decreased Function	1	False	False
+HG00129	EUR	GBR	SLCO1B1	*5/*37 OR *5/*42 OR *5/*52 OR *5/*56	Decreased Function / Possible Decreased Function /   /	4	*5/*37	Decreased Function	1	False	False
+HG00133	EUR	GBR	SLCO1B1	*14/*37 OR *14/*42 OR *14/*52 OR *14/*56	Normal Function / Indeterminate /   /	4	*14/*37	Normal Function	1	False	False
+HG00137	EUR	GBR	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG00173	EUR	FIN	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG00185	EUR	FIN	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG00186	EUR	FIN	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG00190	EUR	FIN	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG00243	EUR	GBR	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG00252	EUR	GBR	SLCO1B1	*14/*37 OR *14/*42 OR *14/*52 OR *14/*56	Normal Function / Indeterminate /   /	4	*14/*37	Normal Function	1	False	False
+HG00256	EUR	GBR	SLCO1B1	*15/*37 OR *15/*42 OR *15/*52 OR *15/*56	Decreased Function / Possible Decreased Function /   /	4	*15/*37	Decreased Function	1	False	False
+HG00271	EUR	FIN	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG00272	EUR	FIN	SLCO1B1	*15/*37 OR *15/*42 OR *15/*52 OR *15/*56	Decreased Function / Possible Decreased Function /   /	4	*15/*37	Decreased Function	1	False	False
+HG00278	EUR	FIN	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG00281	EUR	FIN	SLCO1B1	*20/*37 OR *20/*42 OR *20/*52 OR *20/*56	Normal Function / Indeterminate /   /	4	*20/*37	Normal Function	1	False	False
+HG00282	EUR	FIN	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG00290	EUR	FIN	SLCO1B1	*14/*37 OR *14/*42 OR *14/*52 OR *14/*56	Normal Function / Indeterminate /   /	4	*14/*37	Normal Function	1	False	False
+HG00323	EUR	FIN	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG00324	EUR	FIN	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG00332	EUR	FIN	SLCO1B1	*15/*37 OR *15/*42 OR *15/*52 OR *15/*56	Decreased Function / Possible Decreased Function /   /	4	*15/*37	Decreased Function	1	False	False
+HG00334	EUR	FIN	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG00336	EUR	FIN	SLCO1B1	*20/*37 OR *20/*42 OR *20/*52 OR *20/*56	Normal Function / Indeterminate /   /	4	*20/*37	Normal Function	1	False	False
+HG00339	EUR	FIN	SLCO1B1	*20/*37 OR *20/*42 OR *20/*52 OR *20/*56	Normal Function / Indeterminate /   /	4	*20/*37	Normal Function	1	False	False
+HG00345	EUR	FIN	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG00346	EUR	FIN	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG00349	EUR	FIN	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG00350	EUR	FIN	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG00362	EUR	FIN	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG00365	EUR	FIN	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG00367	EUR	FIN	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG00369	EUR	FIN	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG00371	EUR	FIN	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG00373	EUR	FIN	SLCO1B1	*5/*37 OR *5/*42 OR *5/*52 OR *5/*56	Decreased Function / Possible Decreased Function /   /	4	*5/*37	Decreased Function	1	False	False
+HG00376	EUR	FIN	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG00379	EUR	FIN	SLCO1B1	*20/*37 OR *20/*42 OR *20/*52 OR *20/*56	Normal Function / Indeterminate /   /	4	*20/*37	Normal Function	1	False	False
+HG00380	EUR	FIN	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG00381	EUR	FIN	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG00383	EUR	FIN	SLCO1B1	*15/*37 OR *15/*42 OR *15/*52 OR *15/*56	Decreased Function / Possible Decreased Function /   /	4	*15/*37	Decreased Function	1	False	False
+HG01510	EUR	IBS	SLCO1B1	*20/*37 OR *20/*42 OR *20/*52 OR *20/*56	Normal Function / Indeterminate /   /	4	*20/*37	Normal Function	1	False	False
+HG01522	EUR	IBS	SLCO1B1	*14/*37 OR *14/*42 OR *14/*52 OR *14/*56	Normal Function / Indeterminate /   /	4	*14/*37	Normal Function	1	False	False
+HG01527	EUR	IBS	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG01589	SAS	PJL	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG01593	SAS	PJL	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG01603	EUR	IBS	SLCO1B1	*14/*37 OR *14/*42 OR *14/*52 OR *14/*56	Normal Function / Indeterminate /   /	4	*14/*37	Normal Function	1	False	False
+HG01605	EUR	IBS	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG01607	EUR	IBS	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG01613	EUR	IBS	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG01615	EUR	IBS	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG01617	EUR	IBS	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG01618	EUR	IBS	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG01620	EUR	IBS	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG01624	EUR	IBS	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG01632	EUR	IBS	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG01694	EUR	IBS	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG01709	EUR	IBS	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG01746	EUR	IBS	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG01761	EUR	IBS	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG01765	EUR	IBS	SLCO1B1	*20/*37 OR *20/*42 OR *20/*52 OR *20/*56	Normal Function / Indeterminate /   /	4	*20/*37	Normal Function	1	False	False
+HG01773	EUR	IBS	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG02235	EUR	IBS	SLCO1B1	*20/*37 OR *20/*42 OR *20/*52 OR *20/*56	Normal Function / Indeterminate /   /	4	*20/*37	Normal Function	1	False	False
+HG02493	SAS	PJL	SLCO1B1	*15/*37 OR *15/*42 OR *15/*52 OR *15/*56	Decreased Function / Possible Decreased Function /   /	4	*15/*37	Decreased Function	1	False	False
+HG02597	SAS	PJL	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG02601	SAS	PJL	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG02604	SAS	PJL	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG02651	SAS	PJL	SLCO1B1	*14/*37 OR *14/*42 OR *14/*52 OR *14/*56	Normal Function / Indeterminate /   /	4	*14/*37	Normal Function	1	False	False
+HG02654	SAS	PJL	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG02660	SAS	PJL	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG02684	SAS	PJL	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG02685	SAS	PJL	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG02687	SAS	PJL	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG02688	SAS	PJL	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG02694	SAS	PJL	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG02696	SAS	PJL	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG02697	SAS	PJL	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG02724	SAS	PJL	SLCO1B1	*14/*37 OR *14/*42 OR *14/*52 OR *14/*56	Normal Function / Indeterminate /   /	4	*14/*37	Normal Function	1	False	False
+HG02725	SAS	PJL	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG02728	SAS	PJL	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG02731	SAS	PJL	SLCO1B1	*37/*54 OR *42/*54 OR *52/*54 OR *54/*56	NOT_CALLED	4	*37/*54	NOT_CALLED	1	False	True
+HG02733	SAS	PJL	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG02774	SAS	PJL	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG02775	SAS	PJL	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG02778	SAS	PJL	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG02780	SAS	PJL	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG02783	SAS	PJL	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG02784	SAS	PJL	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG02786	SAS	PJL	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG02789	SAS	PJL	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG02790	SAS	PJL	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG02793	SAS	PJL	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03006	SAS	BEB	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG03007	SAS	BEB	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03012	SAS	BEB	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG03016	SAS	PJL	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG03018	SAS	PJL	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG03019	SAS	PJL	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG03021	SAS	PJL	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03022	SAS	PJL	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03228	SAS	PJL	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03234	SAS	PJL	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03235	SAS	PJL	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03237	SAS	PJL	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG03488	SAS	PJL	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03490	SAS	PJL	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03589	SAS	BEB	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03593	SAS	BEB	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03594	SAS	BEB	SLCO1B1	*15/*37 OR *15/*42 OR *15/*52 OR *15/*56	Decreased Function / Possible Decreased Function /   /	4	*15/*37	Decreased Function	1	False	False
+HG03595	SAS	BEB	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03598	SAS	BEB	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03600	SAS	BEB	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG03604	SAS	BEB	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG03607	SAS	BEB	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG03611	SAS	BEB	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03615	SAS	BEB	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03629	SAS	PJL	SLCO1B1	*15/*37 OR *15/*42 OR *15/*52 OR *15/*56	Decreased Function / Possible Decreased Function /   /	4	*15/*37	Decreased Function	1	False	False
+HG03631	SAS	PJL	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG03640	SAS	PJL	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03642	SAS	STU	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG03643	SAS	STU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03644	SAS	STU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03645	SAS	STU	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG03646	SAS	STU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03652	SAS	PJL	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG03667	SAS	PJL	SLCO1B1	*14/*37 OR *14/*42 OR *14/*52 OR *14/*56	Normal Function / Indeterminate /   /	4	*14/*37	Normal Function	1	False	False
+HG03672	SAS	STU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03673	SAS	STU	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG03679	SAS	STU	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG03680	SAS	STU	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG03681	SAS	STU	SLCO1B1	*15/*37 OR *15/*42 OR *15/*52 OR *15/*56	Decreased Function / Possible Decreased Function /   /	4	*15/*37	Decreased Function	1	False	False
+HG03684	SAS	STU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03685	SAS	STU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03686	SAS	STU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03687	SAS	STU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03689	SAS	STU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03690	SAS	STU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03691	SAS	STU	SLCO1B1	*37/*54 OR *42/*54 OR *52/*54 OR *54/*56	NOT_CALLED	4	*37/*54	NOT_CALLED	1	False	True
+HG03692	SAS	STU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03694	SAS	STU	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG03695	SAS	STU	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG03696	SAS	STU	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG03698	SAS	STU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03705	SAS	PJL	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03706	SAS	PJL	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03708	SAS	PJL	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03711	SAS	STU	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG03717	SAS	ITU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03718	SAS	ITU	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG03720	SAS	ITU	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG03722	SAS	ITU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03727	SAS	ITU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03729	SAS	ITU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03730	SAS	ITU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03731	SAS	ITU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03733	SAS	STU	SLCO1B1	*15/*37 OR *15/*42 OR *15/*52 OR *15/*56	Decreased Function / Possible Decreased Function /   /	4	*15/*37	Decreased Function	1	False	False
+HG03736	SAS	STU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03738	SAS	STU	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG03740	SAS	STU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03741	SAS	STU	SLCO1B1	*37/*51 OR *42/*51 OR *51/*52 OR *51/*56	NOT_CALLED	4	*37/*51	NOT_CALLED	1	False	True
+HG03742	SAS	ITU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03750	SAS	STU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03753	SAS	STU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03756	SAS	STU	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG03757	SAS	STU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03762	SAS	PJL	SLCO1B1	*14/*37 OR *14/*42 OR *14/*52 OR *14/*56	Normal Function / Indeterminate /   /	4	*14/*37	Normal Function	1	False	False
+HG03765	SAS	PJL	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03767	SAS	PJL	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03770	SAS	ITU	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG03772	SAS	ITU	SLCO1B1	*14/*37 OR *14/*42 OR *14/*52 OR *14/*56	Normal Function / Indeterminate /   /	4	*14/*37	Normal Function	1	False	False
+HG03773	SAS	ITU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03774	SAS	ITU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03775	SAS	ITU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03777	SAS	ITU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03779	SAS	ITU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03786	SAS	ITU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03787	SAS	ITU	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG03789	SAS	ITU	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG03790	SAS	ITU	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG03793	SAS	BEB	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03800	SAS	BEB	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG03805	SAS	BEB	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG03808	SAS	BEB	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03809	SAS	BEB	SLCO1B1	*15/*37 OR *15/*42 OR *15/*52 OR *15/*56	Decreased Function / Possible Decreased Function /   /	4	*15/*37	Decreased Function	1	False	False
+HG03814	SAS	BEB	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03815	SAS	BEB	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03821	SAS	BEB	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03823	SAS	BEB	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03824	SAS	BEB	SLCO1B1	*20/*37 OR *20/*42 OR *20/*52 OR *20/*56	Normal Function / Indeterminate /   /	4	*20/*37	Normal Function	1	False	False
+HG03830	SAS	BEB	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03833	SAS	BEB	SLCO1B1	*14/*37 OR *14/*42 OR *14/*52 OR *14/*56	Normal Function / Indeterminate /   /	4	*14/*37	Normal Function	1	False	False
+HG03837	SAS	STU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03838	SAS	STU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03846	SAS	STU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03848	SAS	STU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03849	SAS	STU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03850	SAS	STU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03851	SAS	STU	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG03854	SAS	STU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03858	SAS	STU	SLCO1B1	*15/*37 OR *15/*42 OR *15/*52 OR *15/*56	Decreased Function / Possible Decreased Function /   /	4	*15/*37	Decreased Function	1	False	False
+HG03861	SAS	ITU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03863	SAS	ITU	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG03866	SAS	ITU	SLCO1B1	*37/*54 OR *42/*54 OR *52/*54 OR *54/*56	NOT_CALLED	4	*37/*54	NOT_CALLED	1	False	True
+HG03867	SAS	ITU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03869	SAS	ITU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03872	SAS	ITU	SLCO1B1	*37/*54 OR *42/*54 OR *52/*54 OR *54/*56	NOT_CALLED	4	*37/*54	NOT_CALLED	1	False	True
+HG03873	SAS	ITU	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG03874	SAS	ITU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03875	SAS	ITU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03882	SAS	ITU	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG03884	SAS	STU	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG03885	SAS	STU	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG03886	SAS	STU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03890	SAS	STU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03894	SAS	STU	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG03895	SAS	STU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03896	SAS	STU	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG03897	SAS	STU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03899	SAS	STU	SLCO1B1	*15/*37 OR *15/*42 OR *15/*52 OR *15/*56	Decreased Function / Possible Decreased Function /   /	4	*15/*37	Decreased Function	1	False	False
+HG03905	SAS	BEB	SLCO1B1	*14/*37 OR *14/*42 OR *14/*52 OR *14/*56	Normal Function / Indeterminate /   /	4	*14/*37	Normal Function	1	False	False
+HG03907	SAS	BEB	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG03910	SAS	BEB	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG03914	SAS	BEB	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03917	SAS	BEB	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03920	SAS	BEB	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03928	SAS	BEB	SLCO1B1	*14/*37 OR *14/*42 OR *14/*52 OR *14/*56	Normal Function / Indeterminate /   /	4	*14/*37	Normal Function	1	False	False
+HG03931	SAS	BEB	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG03934	SAS	BEB	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG03937	SAS	BEB	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03940	SAS	BEB	SLCO1B1	*15/*37 OR *15/*42 OR *15/*52 OR *15/*56	Decreased Function / Possible Decreased Function /   /	4	*15/*37	Decreased Function	1	False	False
+HG03941	SAS	BEB	SLCO1B1	*15/*37 OR *15/*42 OR *15/*52 OR *15/*56	Decreased Function / Possible Decreased Function /   /	4	*15/*37	Decreased Function	1	False	False
+HG03943	SAS	STU	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG03944	SAS	STU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03945	SAS	STU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03947	SAS	STU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03949	SAS	STU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03951	SAS	STU	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG03953	SAS	STU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03955	SAS	STU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03960	SAS	ITU	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG03965	SAS	ITU	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG03967	SAS	ITU	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG03971	SAS	ITU	SLCO1B1	*15/*37 OR *15/*42 OR *15/*52 OR *15/*56	Decreased Function / Possible Decreased Function /   /	4	*15/*37	Decreased Function	1	False	False
+HG03974	SAS	ITU	SLCO1B1	*14/*37 OR *14/*42 OR *14/*52 OR *14/*56	Normal Function / Indeterminate /   /	4	*14/*37	Normal Function	1	False	False
+HG03978	SAS	ITU	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG03985	SAS	STU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03989	SAS	STU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03990	SAS	STU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03995	SAS	STU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG03998	SAS	STU	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG03999	SAS	STU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG04001	SAS	ITU	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG04006	SAS	STU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG04014	SAS	ITU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG04015	SAS	ITU	SLCO1B1	*15/*37 OR *15/*42 OR *15/*52 OR *15/*56	Decreased Function / Possible Decreased Function /   /	4	*15/*37	Decreased Function	1	False	False
+HG04017	SAS	ITU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG04018	SAS	ITU	SLCO1B1	*14/*37 OR *14/*42 OR *14/*52 OR *14/*56	Normal Function / Indeterminate /   /	4	*14/*37	Normal Function	1	False	False
+HG04020	SAS	ITU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG04023	SAS	ITU	SLCO1B1	*37/*54 OR *42/*54 OR *52/*54 OR *54/*56	NOT_CALLED	4	*37/*54	NOT_CALLED	1	False	True
+HG04025	SAS	ITU	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG04029	SAS	STU	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG04033	SAS	STU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG04035	SAS	STU	SLCO1B1	*15/*37 OR *15/*42 OR *15/*52 OR *15/*56	Decreased Function / Possible Decreased Function /   /	4	*15/*37	Decreased Function	1	False	False
+HG04039	SAS	STU	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG04042	SAS	STU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG04054	SAS	ITU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG04059	SAS	ITU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG04060	SAS	ITU	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG04061	SAS	ITU	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG04062	SAS	ITU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG04063	SAS	ITU	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG04070	SAS	ITU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG04075	SAS	STU	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG04080	SAS	ITU	SLCO1B1	*20/*37 OR *20/*42 OR *20/*52 OR *20/*56	Normal Function / Indeterminate /   /	4	*20/*37	Normal Function	1	False	False
+HG04090	SAS	ITU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG04093	SAS	ITU	SLCO1B1	*15/*37 OR *15/*42 OR *15/*52 OR *15/*56	Decreased Function / Possible Decreased Function /   /	4	*15/*37	Decreased Function	1	False	False
+HG04094	SAS	ITU	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG04096	SAS	ITU	SLCO1B1	*37/*54 OR *42/*54 OR *52/*54 OR *54/*56	NOT_CALLED	4	*37/*54	NOT_CALLED	1	False	True
+HG04098	SAS	ITU	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG04107	SAS	STU	SLCO1B1	*15/*37 OR *15/*42 OR *15/*52 OR *15/*56	Decreased Function / Possible Decreased Function /   /	4	*15/*37	Decreased Function	1	False	False
+HG04118	SAS	ITU	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG04131	SAS	BEB	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG04140	SAS	BEB	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG04141	SAS	BEB	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG04144	SAS	BEB	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG04152	SAS	BEB	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG04153	SAS	BEB	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG04155	SAS	BEB	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG04156	SAS	BEB	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG04159	SAS	BEB	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG04161	SAS	BEB	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG04162	SAS	BEB	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG04164	SAS	BEB	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG04171	SAS	BEB	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG04180	SAS	BEB	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG04182	SAS	BEB	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG04183	SAS	BEB	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG04185	SAS	BEB	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG04186	SAS	BEB	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG04188	SAS	BEB	SLCO1B1	*15/*37 OR *15/*42 OR *15/*52 OR *15/*56	Decreased Function / Possible Decreased Function /   /	4	*15/*37	Decreased Function	1	False	False
+HG04189	SAS	BEB	SLCO1B1	*14/*37 OR *14/*42 OR *14/*52 OR *14/*56	Normal Function / Indeterminate /   /	4	*14/*37	Normal Function	1	False	False
+HG04198	SAS	ITU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG04200	SAS	ITU	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG04202	SAS	ITU	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG04206	SAS	ITU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG04209	SAS	ITU	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG04210	SAS	STU	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+HG04212	SAS	ITU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG04216	SAS	ITU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG04219	SAS	ITU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+HG04227	SAS	STU	SLCO1B1	*37/*54 OR *42/*54 OR *52/*54 OR *54/*56	NOT_CALLED	4	*37/*54	NOT_CALLED	1	False	True
+HG04238	SAS	ITU	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+NA11933	EUR	CEU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+NA12006	EUR	CEU	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+NA12155	EUR	CEU	SLCO1B1	*14/*37 OR *14/*42 OR *14/*52 OR *14/*56	Normal Function / Indeterminate /   /	4	*14/*37	Normal Function	1	False	False
+NA12156	EUR	CEU	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+NA12283	EUR	CEU	SLCO1B1	*5/*37 OR *5/*42 OR *5/*52 OR *5/*56	Decreased Function / Possible Decreased Function /   /	4	*5/*37	Decreased Function	1	False	False
+NA12718	EUR	CEU	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+NA20514	EUR	TSI	SLCO1B1	*5/*37 OR *5/*42 OR *5/*52 OR *5/*56	Decreased Function / Possible Decreased Function /   /	4	*5/*37	Decreased Function	1	False	False
+NA20519	EUR	TSI	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+NA20536	EUR	TSI	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+NA20753	EUR	TSI	SLCO1B1	*5/*37 OR *5/*42 OR *5/*52 OR *5/*56	Decreased Function / Possible Decreased Function /   /	4	*5/*37	Decreased Function	1	False	False
+NA20754	EUR	TSI	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+NA20795	EUR	TSI	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+NA20822	EUR	TSI	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+NA20845	SAS	GIH	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+NA20846	SAS	GIH	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+NA20847	SAS	GIH	SLCO1B1	*14/*37 OR *14/*42 OR *14/*52 OR *14/*56	Normal Function / Indeterminate /   /	4	*14/*37	Normal Function	1	False	False
+NA20850	SAS	GIH	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+NA20851	SAS	GIH	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+NA20853	SAS	GIH	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+NA20854	SAS	GIH	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+NA20856	SAS	GIH	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+NA20859	SAS	GIH	SLCO1B1	*37/*54 OR *42/*54 OR *52/*54 OR *54/*56	NOT_CALLED	4	*37/*54	NOT_CALLED	1	False	True
+NA20863	SAS	GIH	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+NA20864	SAS	GIH	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+NA20866	SAS	GIH	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+NA20867	SAS	GIH	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+NA20869	SAS	GIH	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+NA20870	SAS	GIH	SLCO1B1	*15/*37 OR *15/*42 OR *15/*52 OR *15/*56	Decreased Function / Possible Decreased Function /   /	4	*15/*37	Decreased Function	1	False	False
+NA20872	SAS	GIH	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+NA20874	SAS	GIH	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+NA20876	SAS	GIH	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+NA20881	SAS	GIH	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+NA20882	SAS	GIH	SLCO1B1	*15/*37 OR *15/*42 OR *15/*52 OR *15/*56	Decreased Function / Possible Decreased Function /   /	4	*15/*37	Decreased Function	1	False	False
+NA20884	SAS	GIH	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+NA20885	SAS	GIH	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+NA20886	SAS	GIH	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+NA20889	SAS	GIH	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+NA20891	SAS	GIH	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+NA20892	SAS	GIH	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+NA20897	SAS	GIH	SLCO1B1	*20/*37 OR *20/*42 OR *20/*52 OR *20/*56	Normal Function / Indeterminate /   /	4	*20/*37	Normal Function	1	False	False
+NA20899	SAS	GIH	SLCO1B1	*5/*37 OR *5/*42 OR *5/*52 OR *5/*56	Decreased Function / Possible Decreased Function /   /	4	*5/*37	Decreased Function	1	False	False
+NA20900	SAS	GIH	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+NA20901	SAS	GIH	SLCO1B1	*14/*37 OR *14/*42 OR *14/*52 OR *14/*56	Normal Function / Indeterminate /   /	4	*14/*37	Normal Function	1	False	False
+NA20902	SAS	GIH	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+NA20903	SAS	GIH	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+NA20904	SAS	GIH	SLCO1B1	*14/*37 OR *14/*42 OR *14/*52 OR *14/*56	Normal Function / Indeterminate /   /	4	*14/*37	Normal Function	1	False	False
+NA20905	SAS	GIH	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+NA20906	SAS	GIH	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+NA20908	SAS	GIH	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+NA21086	SAS	GIH	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+NA21087	SAS	GIH	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+NA21089	SAS	GIH	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+NA21090	SAS	GIH	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+NA21091	SAS	GIH	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+NA21097	SAS	GIH	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+NA21098	SAS	GIH	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+NA21099	SAS	GIH	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+NA21101	SAS	GIH	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+NA21102	SAS	GIH	SLCO1B1	*15/*37 OR *15/*42 OR *15/*52 OR *15/*56	Decreased Function / Possible Decreased Function /   /	4	*15/*37	Decreased Function	1	False	False
+NA21104	SAS	GIH	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+NA21105	SAS	GIH	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+NA21106	SAS	GIH	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+NA21109	SAS	GIH	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+NA21111	SAS	GIH	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+NA21113	SAS	GIH	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+NA21115	SAS	GIH	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+NA21117	SAS	GIH	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+NA21118	SAS	GIH	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+NA21119	SAS	GIH	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+NA21120	SAS	GIH	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+NA21122	SAS	GIH	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+NA21124	SAS	GIH	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+NA21125	SAS	GIH	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+NA21127	SAS	GIH	SLCO1B1	*37/*54 OR *42/*54 OR *52/*54 OR *54/*56	NOT_CALLED	4	*37/*54	NOT_CALLED	1	False	True
+NA21129	SAS	GIH	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+NA21130	SAS	GIH	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+NA21133	SAS	GIH	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+NA21135	SAS	GIH	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+NA21137	SAS	GIH	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False
+NA21143	SAS	GIH	SLCO1B1	*1/*37 OR *1/*42 OR *1/*52 OR *1/*56	Normal Function / Indeterminate /   /	4	*1/*37	Normal Function	1	False	False
+NA21144	SAS	GIH	SLCO1B1	*37/*37 OR *37/*42 OR *37/*52 OR *37/*56 OR *42/*42 OR *42/*52 OR *42/*56 OR *52/*52 OR *52/*56 OR *56/*56	Normal Function / Indeterminate /   /   / Indeterminate /   /   /   /   /	10	*37/*37	Normal Function	1	False	False

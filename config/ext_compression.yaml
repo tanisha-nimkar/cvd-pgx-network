@@ -1,0 +1,73 @@
+# =====================================================================
+# CVD-PGX Compression Extension: Configuration File
+# Version-locked: PharmCAT v3.4.0 | GRCh38 | 1000G 30x NYGC Phased Panel
+# =====================================================================
+
+project:
+  name: "cvd-pgx-compression"
+  random_seed: 42
+
+paths:
+  pedigree: "data/raw/extension/20130606_g1k_3202_samples_ped_population.txt"
+  strict_mask: "data/raw/extension/20160622.allChr.mask.bed"
+  pharmcat_jar: "tools/pharmcat-3.4.0/pharmcat.jar"
+  pharmcat_preprocessor: "tools/pharmcat-3.4.0/pharmcat_vcf_preprocessor"
+  pharmcat_positions: "data/raw/extension/pharmcat_positions_3.4.0.vcf.bgz"
+  
+remote_vcfs:
+  base_url: "https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/1000G_2504_high_coverage/working/20220422_3202_phased_SNV_INDEL_SV"
+  chr4: "1kGP_high_coverage_Illumina.chr4.filtered.SNV_INDEL_SV_phased_panel.vcf.gz"
+  chr10: "1kGP_high_coverage_Illumina.chr10.filtered.SNV_INDEL_SV_phased_panel.vcf.gz"
+  chr12: "1kGP_high_coverage_Illumina.chr12.filtered.SNV_INDEL_SV_phased_panel.vcf.gz"
+
+genomic_intervals:
+  ABCG2: "chr4:88081171-88181171"
+  CYP2C19: "chr10:94711900-94902914"
+  SLCO1B1: "chr12:21091575-21289158"
+
+target_populations:
+  sas_cohorts:
+    - "GIH"  # Gujarati Indians in Houston, Texas, USA
+    - "ITU"  # Indian Telugu in the UK
+    - "PJL"  # Punjabi in Lahore, Pakistan
+    - "BEB"  # Bengali in Bangladesh
+    - "STU"  # Sri Lankan Tamil in the UK
+  eur_superpop:
+    - "CEU"
+    - "TSI"
+    - "FIN"
+    - "GBR"
+    - "IBS"
+
+clinical_scenarios:
+  scenario_a:
+    antiplatelet: "Clopidogrel"
+    statin: "Atorvastatin"
+    doses: [40, 80]
+  scenario_b:
+    antiplatelet: "Clopidogrel"
+    statin: "Rosuvastatin"
+    doses: [20, 40]
+
+clinical_baselines:
+  amp_cyp2c19_tier1:
+    - "*2"
+    - "*3"
+    - "*17"
+  amp_cyp2c19_tier2:
+    - "*4A"
+    - "*4B"
+    - "*5"
+    - "*6"
+    - "*7"
+    - "*8"
+    - "*9"
+    - "*10"
+    - "*35"
+  single_snp_proxies:
+    SLCO1B1: "rs4149056"
+    ABCG2: "rs2231142"
+
+compression:
+  recovery_floors: [0.80, 0.85, 0.90]
+  bootstrap_resamples: 1000

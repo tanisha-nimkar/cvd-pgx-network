@@ -243,3 +243,14 @@
 | Cytoscape Style Spec | Export parameters and visual encoding frozen in `docs/cytoscape_styling.md` |
 | Fresh-Clone Replication | Evaluated on `../cvd-pgx-fresh-test`; 100% byte/structural match on upstream core tables; 10/10 top variant overlap |
 | Final Freeze Tag | `week12-frozen` |
+
+## Extension Stage 1: Data Sources & Tool Provenance (Recorded 2026-11-26)
+- **PharmCAT Pipeline Release:** v3.4.0 (GitHub release 2026-07-14, JAR MD5 verified).
+- **Human Reference FASTA:** GRCh38/hg38 from Zenodo (`records/7288118/files/GRCh38_reference_fasta.tar`, reference.fna.bgz, 843 MB).
+- **1000 Genomes 30× Phased VCFs:** EBI IGSR release `20220422_3202_phased_SNV_INDEL_SV` (chr4, chr10, chr12).
+- **1000 Genomes Pedigree & Panel:** `integrated_call_samples.panel` (2,504 unrelated individuals verified).
+- **GRCh38 Strict Accessibility Mask:** EBI IGSR `20160622.allChr.mask.bed` (122 MB).
+- **Local Slices & Processed VCFs:**
+  - `data/processed/extension/target_3genes_phased.vcf.bgz` (13,966 variants across 992 samples)
+  - `data/processed/extension/full_mode1_strict.vcf.bgz` (37 variants)
+  - `data/processed/extension/full_mode2_maskref.vcf.bgz` (67 variants)
