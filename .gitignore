@@ -25,3 +25,15 @@ data/processed/ensembl_pop_cache*.json
 logs/
 ../cvd-pgx-fresh-test/
 ../cvd_reference_snapshot/
+
+# --- CVD-PGX Compression Extension ---
+tools/
+data/raw/extension/
+data/processed/extension/
+*.vcf.gz
+*.vcf.bgz
+*.csi
+*.tbi
+*.fa
+*.fa.fai
+pharmcat.log
