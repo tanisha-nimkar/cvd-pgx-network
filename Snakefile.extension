@@ -1,0 +1,102 @@
+# Snakefile.extension
+# Master reproducible execution workflow for the CVD-PGx Extension Study.
+# Evaluates 992 unrelated 1000G samples across CYP2C19, SLCO1B1, and ABCG2.
+
+rule all:
+    input:
+        "results/extension/qc/cohort_counts.tsv",
+        "results/extension/qc/mask_and_missingness_audit.tsv",
+        "results/extension/qc/pharmcat_callability_audit.tsv",
+        "results/extension/qc/mode1_vs_mode2_concordance.tsv",
+        "results/extension/cooccurrence/single_gene_prevalence.tsv",
+        "results/extension/cooccurrence/scenario_A_atorvastatin_cooccurrence.tsv",
+        "results/extension/cooccurrence/scenario_B_rosuvastatin_table5_cooccurrence.tsv",
+        "results/extension/compression/selected_panels.json",
+        "results/extension/compression/panel_concordance_summary.tsv",
+        "results/extension/compression/phase_stress_test_summary.tsv",
+        "results/extension/figures/fig1_callability_and_dose_jump.png",
+        "results/extension/figures/fig2_pareto_and_loco_stability.png",
+        "results/extension/figures/fig3_phase_loss_and_taxonomy.png"
+
+rule ext01_filter_unrelated:
+    input:
+        panel="data/raw/extension/integrated_call_samples.panel",
+        cfg="config/ext_compression.yaml"
+    output:
+        counts="results/extension/qc/cohort_counts.tsv",
+        sas_samples="data/processed/extension/samples_sas_unrelated.txt",
+        eur_samples="data/processed/extension/samples_eur_unrelated.txt",
+        all_samples="data/processed/extension/samples_all_target.txt"
+    shell:
+        "python scripts/ext01_filter_unrelated.py"
+
+rule ext02_slice_qc_mask:
+    input:
+        samples="data/processed/extension/samples_all_target.txt",
+        cfg="config/ext_compression.yaml"
+    output:
+        m1_vcf="data/processed/extension/full_mode1_strict.vcf.bgz",
+        m2_vcf="data/processed/extension/full_mode2_maskref.vcf.bgz",
+        audit="results/extension/qc/mask_and_missingness_audit.tsv"
+    shell:
+        "python scripts/ext02_slice_qc_mask.py"
+
+rule ext03_run_pharmcat_full:
+    input:
+        m1_vcf="data/processed/extension/full_mode1_strict.vcf.bgz",
+        m2_vcf="data/processed/extension/full_mode2_maskref.vcf.bgz"
+    output:
+        call_audit="results/extension/qc/pharmcat_callability_audit.tsv",
+        conc_audit="results/extension/qc/mode1_vs_mode2_concordance.tsv",
+        m1_calls="results/extension/qc/pharmcat_calls_mode1_strict.tsv",
+        m2_calls="results/extension/qc/pharmcat_calls_mode2_maskref.tsv"
+    shell:
+        "python scripts/ext03_run_pharmcat_full.py"
+
+rule ext04_cooccurrence_audit:
+    input:
+        calls="results/extension/qc/pharmcat_calls_mode2_maskref.tsv"
+    output:
+        single="results/extension/cooccurrence/single_gene_prevalence.tsv",
+        scen_a="results/extension/cooccurrence/scenario_A_atorvastatin_cooccurrence.tsv",
+        scen_b="results/extension/cooccurrence/scenario_B_rosuvastatin_table5_cooccurrence.tsv"
+    shell:
+        "python scripts/ext04_cooccurrence_audit.py"
+
+rule ext05_optimize_panels:
+    input:
+        m2_vcf="data/processed/extension/full_mode2_maskref.vcf.bgz",
+        calls="results/extension/qc/pharmcat_calls_mode2_maskref.tsv"
+    output:
+        panels="results/extension/compression/selected_panels.json",
+        summary="results/extension/compression/sas_greedy_frontier_summary.tsv"
+    shell:
+        "python scripts/ext05_optimize_panels.py"
+
+rule ext06_recall_and_phase_audit:
+    input:
+        m2_vcf="data/processed/extension/full_mode2_maskref.vcf.bgz",
+        panels="results/extension/compression/selected_panels.json"
+    output:
+        conc="results/extension/compression/panel_concordance_summary.tsv",
+        miss="results/extension/compression/miss_rate_audit.tsv",
+        phase="results/extension/compression/phase_stress_test_summary.tsv"
+    shell:
+        "python scripts/ext06_recall_and_phase_audit.py"
+
+rule ext07_generate_figures:
+    input:
+        m2_audit="results/extension/qc/mask_and_missingness_audit.tsv",
+        call_audit="results/extension/qc/pharmcat_callability_audit.tsv",
+        scen_a="results/extension/cooccurrence/scenario_A_atorvastatin_cooccurrence.tsv",
+        scen_b="results/extension/cooccurrence/scenario_B_rosuvastatin_table5_cooccurrence.tsv",
+        panels_json="results/extension/compression/selected_panels.json",
+        panel_conc="results/extension/compression/panel_concordance_summary.tsv",
+        phase_sum="results/extension/compression/phase_stress_test_summary.tsv",
+        miss_audit="results/extension/compression/miss_rate_audit.tsv"
+    output:
+        fig1="results/extension/figures/fig1_callability_and_dose_jump.png",
+        fig2="results/extension/figures/fig2_pareto_and_loco_stability.png",
+        fig3="results/extension/figures/fig3_phase_loss_and_taxonomy.png"
+    shell:
+        "python scripts/ext07_generate_figures.py"
