@@ -296,3 +296,11 @@ formal_status: READY FOR WEEK 13 MANUSCRIPT DRAFTING
   2. Confirmed that actionable co-occurrence frequency increases >10-fold between 40 mg and 80 mg atorvastatin starting doses in South Asians (0.42% vs 4.38%), validating Hypothesis H1.
   3. Identified significant intra-SAS variance between unpooled cohorts (GIH: 0.0% vs ITU: 7.00% at 80 mg), establishing the biological necessity of unpooled cohort reporting.
   4. Locked complete-case calls for Stage 3 marker compression.
+
+## Decision #10: Stage 3 Panel Selection & Pareto Frontier Lock
+- **Date:** 2026-11-26
+- **Status:** Resolved
+- **Decision:**
+  1. Enforced true lexicographical max-min objective function over cohort-and-gene recommendation concordance.
+  2. Locked SAS Pareto frontier (k=1 to k=8) and clinical baselines (AMP Tier 1/2 + statin proxies).
+  3. Confirmed 100% LOCO Jaccard stability across GIH, ITU, PJL, BEB, and STU.
