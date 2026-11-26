@@ -1,0 +1,8 @@
+Cohort	N_Total	N_CompleteCase_A	DualAlert_40mg_k	DualAlert_40mg_Pct	DualAlert_40mg_95CI	DualAlert_80mg_k	DualAlert_80mg_Pct	DualAlert_80mg_95CI
+GIH	103	99	0	0.0	0.0-3.74	0	0.0	0.0-3.74
+ITU	102	100	1	1.0	0.18-5.45	7	7.0	3.43-13.75
+PJL	96	96	1	1.04	0.18-5.67	4	4.17	1.63-10.23
+BEB	86	84	0	0.0	0.0-4.37	5	5.95	2.57-13.19
+STU	102	100	0	0.0	0.0-3.7	5	5.0	2.15-11.18
+SAS (Pooled)	489	479	2	0.42	0.11-1.51	21	4.38	2.89-6.61
+EUR (Comparator)	503	501	1	0.2	0.04-1.12	35	6.99	5.07-9.56

@@ -287,3 +287,12 @@ formal_status: READY FOR WEEK 13 MANUSCRIPT DRAFTING
   2. Confirmed 1000G 30× phased VCFs contain FORMAT=GT only. QC protocol adapted to enforce variant-level FILTER=PASS and coordinate-level GRCh38 strict accessibility mask auditing (Gate V2).
   3. Formally adopted **Mode 2 (Regionally Mask-Verified Reference)** as the primary truth callset for all downstream CPIC co-occurrence and compression experiments. Mode 1 (Strict No-Call) is retained strictly as an empirical sensitivity benchmark demonstrating the failure of variant-only VCFs.
   4. Verified complete-case denominator sizes: SAS N=489 (GIH: 103, ITU: 102, PJL: 96, BEB: 86, STU: 102); EUR N=503.
+
+## Decision #9: Stage 2 Co-Occurrence Lock & Dose-Stratification Validation
+- **Date:** 2026-11-26
+- **Status:** Resolved
+- **Decision:**
+  1. Verified complete-case dual-therapy denominators: N_A = 479 (SAS) / 501 (EUR); N_B = 479 (SAS) / 501 (EUR).
+  2. Confirmed that actionable co-occurrence frequency increases >10-fold between 40 mg and 80 mg atorvastatin starting doses in South Asians (0.42% vs 4.38%), validating Hypothesis H1.
+  3. Identified significant intra-SAS variance between unpooled cohorts (GIH: 0.0% vs ITU: 7.00% at 80 mg), establishing the biological necessity of unpooled cohort reporting.
+  4. Locked complete-case calls for Stage 3 marker compression.
