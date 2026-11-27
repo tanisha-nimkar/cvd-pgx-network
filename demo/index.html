@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Decoding the Dose — Cardiovascular PGx Benchmark</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="vendor/three.min.js"></script>
+</head>
+<body>
+  <!-- HEADER (Strict Zero-Identity Compliance) -->
+  <header class="app-header">
+    <div class="header-main">
+      <div class="title-row">
+        <h1>Decoding the Dose</h1>
+        <span class="badge badge-teal">ext-v2.0 Benchmark</span>
+        <span class="badge badge-slot" id="slotBadge" title="Click to enter your Aavishkar slot number">Slot #—</span>
+      </div>
+      <p class="subtitle">
+        A Computational Framework for Streamlining Cardiovascular Genetic Panels in South Asians ·
+        <strong>992</strong> Reference Genomes (1000 Genomes) · PharmCAT v3.4.0 · CPIC 2022
+      </p>
+    </div>
+    <div class="header-actions">
+      <!-- Light / Dark Theme Switcher -->
+      <button class="btn-outline" id="themeBtn" type="button" title="Switch Light/Dark Mode">
+        <span id="themeIcon">☀️</span> <span id="themeLabel">Light Mode</span>
+      </button>
+      <button class="btn-outline" id="missingBtn" type="button">Missing-Data Audit</button>
+      <button class="btn-outline" id="evidenceBtn" type="button">Statistical Provenance</button>
+    </div>
+  </header>
+
+  <!-- MAIN DUAL-PANEL WORKSPACE -->
+  <main class="workspace">
+
+    <!-- ============================================================== -->
+    <!-- LEFT PANEL: INTERACTIVE COHORT & DOSE BENCHMARK                -->
+    <!-- ============================================================== -->
+    <section class="panel">
+      <div class="panel-head">
+        <div>
+          <span class="kicker">STEP 1 · COHORT &amp; DOSE BENCHMARK</span>
+          <h2>Select an Ancestry Cohort &amp; Drug Dose</h2>
+        </div>
+        <span class="badge badge-neutral">Reference Genomes (Not Patients)</span>
+      </div>
+
+      <!-- Schematic Ancestry Selector -->
+      <div class="cohort-block">
+        <div class="cohort-group-label">
+          <span>SOUTH ASIAN COHORTS (UNPOOLED)</span>
+          <span class="muted-inline">Click any group to compare</span>
+        </div>
+        <div class="cohort-grid" id="sasCohortBtns">
+          <button class="cohort-tile active" data-cohort="ITU" type="button">
+            <span class="ct-code">ITU</span>
+            <span class="ct-name">Telugu</span>
+          </button>
+          <button class="cohort-tile" data-cohort="GIH" type="button">
+            <span class="ct-code">GIH</span>
+            <span class="ct-name">Gujarati</span>
+          </button>
+          <button class="cohort-tile" data-cohort="BEB" type="button">
+            <span class="ct-code">BEB</span>
+            <span class="ct-name">Bengali</span>
+          </button>
+          <button class="cohort-tile" data-cohort="STU" type="button">
+            <span class="ct-code">STU</span>
+            <span class="ct-name">Tamil</span>
+          </button>
+          <button class="cohort-tile" data-cohort="PJL" type="button">
+            <span class="ct-code">PJL</span>
+            <span class="ct-name">Punjabi</span>
+          </button>
+        </div>
+
+        <div class="cohort-compare-row" id="compCohortBtns">
+          <button class="cohort-tile wide" data-cohort="SAS" type="button">
+            <span class="ct-code">SAS Pooled</span>
+            <span class="ct-name">All 5 South Asian Groups (n=431 callable)</span>
+          </button>
+          <button class="cohort-tile wide" data-cohort="EUR" type="button">
+            <span class="ct-code">EUR Comparator</span>
+            <span class="ct-name">European Reference (n=499 callable)</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Drug + Dose Switcher -->
+      <div class="dose-block">
+        <div class="dose-top">
+          <span class="kicker">PRESCRIBED STATIN + CLOPIDOGREL SCENARIO</span>
+          <div class="drug-tabs" id="drugTabs">
+            <button class="drug-tab active" data-drug="atorva" type="button">Atorvastatin</button>
+            <button class="drug-tab" data-drug="rosuva" type="button">Rosuvastatin (Table 5)</button>
+          </div>
+        </div>
+        <div class="dose-btns" id="doseBtns"></div>
+      </div>
+
+      <!-- Result Card -->
+      <div class="result-card" id="resultCard"></div>
+
+      <!-- Quick Comparison Strip -->
+      <div class="unpooled-mini">
+        <div class="mini-head">
+          <span class="kicker">WHY UNPOOLING MATTERS AT 80 MG ATORVASTATIN</span>
+          <span class="stat-pill">Fisher p = 0.0139</span>
+        </div>
+        <div class="mini-bars" id="miniBars"></div>
+      </div>
+
+      <!-- Assay Modality & Economic Context -->
+      <div class="econ-box">
+        <div class="econ-head">
+          <span class="kicker">TRANSLATIONAL CONTEXT · ASSAY MODALITY COMPARISON</span>
+          <span class="muted-inline">Illustrative Indian lab context</span>
+        </div>
+        <div class="econ-grid">
+          <div class="econ-side econ-seq">
+            <div class="econ-title">Whole-Genome / Exome Sequencing</div>
+            <div class="econ-price">₹20,000 – ₹30,000</div>
+            <div class="econ-desc">Tests 71+ gene sites · 2–4 weeks wait · Needs NGS core lab</div>
+          </div>
+          <div class="econ-vs">VS</div>
+          <div class="econ-side econ-pcr">
+            <div class="econ-title">Targeted 4-Marker PCR Panel</div>
+            <div class="econ-price">₹500 – ₹800</div>
+            <div class="econ-desc">4 essential DNA sites · ~3-hour result · Standard hospital PCR</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================== -->
+    <!-- RIGHT PANEL: 3D TARGETED-LOCUS & PHASING ENGINE                -->
+    <!-- ============================================================== -->
+    <section class="panel">
+      <div class="panel-head">
+        <div>
+          <span class="kicker">STEP 2 · MARKER COMPRESSION &amp; PHASING MODEL</span>
+          <h2>Interactive 3D DNA Locus Explorer</h2>
+        </div>
+        <div class="mode-switch" id="helixModeBtns">
+          <button class="mode-btn active" data-hmode="panel" type="button">4-Marker Panel</button>
+          <button class="mode-btn" data-hmode="all71" type="button">All 71 Core Sites</button>
+        </div>
+      </div>
+
+      <!-- 3D Viewport with Clear Built-in Color Legend -->
+      <div class="viewport-box">
+        <div id="threeContainer"></div>
+        <div class="overlay-hint">Drag to rotate · Scroll to zoom · Click any glowing sphere</div>
+
+        <!-- Color Legend -->
+        <div class="overlay-legend" id="helixLegend">
+          <div class="leg-item"><span class="dot" style="background:#2dd4bf"></span><em>CYP2C19</em> (*2, *3 · Clopidogrel)</div>
+          <div class="leg-item"><span class="dot" style="background:#fb7185"></span><em>SLCO1B1</em> (*5 · Atorvastatin)</div>
+          <div class="leg-item"><span class="dot" style="background:#38bdf8"></span><em>ABCG2</em> (Q141K · Rosuvastatin)</div>
+          <div class="leg-item hidden" id="legExtra71"><span class="dot" style="background:#fbbf24"></span>67 Other Core Sites (Dropped)</div>
+          <div class="leg-item hidden" id="legPhase37"><span class="dot" style="background:#fde047"></span><em>SLCO1B1</em> *37 (Moves Cis ↔ Trans)</div>
+        </div>
+
+        <!-- Phasing Control Bar -->
+        <div class="overlay-phase">
+          <div class="phase-left">
+            <span class="phase-lbl">Test Chromosome Phase (<em>SLCO1B1</em>):</span>
+            <div class="phase-pills">
+              <button class="ppill active" data-ph="off" type="button">Panel View</button>
+              <button class="ppill" data-ph="trans" type="button">Opposite Strands (Trans)</button>
+              <button class="ppill" data-ph="cis" type="button">Same Strand (Cis)</button>
+            </div>
+          </div>
+          <div class="phase-note" id="phaseNote">
+            Watch how 4 targeted sites replace 71 full-gene sites.
+          </div>
+        </div>
+      </div>
+
+      <!-- Clickable Marker Selector -->
+      <div class="marker-pills" id="markerPills"></div>
+
+      <!-- Plain-Language Explanation Card -->
+      <div class="marker-card" id="markerCard"></div>
+
+      <!-- 3 Clean Benchmark Metrics -->
+      <div class="metric-trio">
+        <div class="metric-tile">
+          <span class="kicker">GUIDANCE MATCH (k=4)</span>
+          <div class="m-big" style="color:var(--teal)">80.91%</div>
+          <div class="m-sub">Matches 5-marker standard (80.98%) with 20% fewer markers</div>
+        </div>
+        <div class="metric-tile">
+          <span class="kicker">CROSS-COHORT STABILITY</span>
+          <div class="m-big">0.87 <span class="m-unit">Jaccard</span></div>
+          <div class="m-sub">Consistent marker picks across 5 leave-one-cohort-out folds</div>
+        </div>
+        <div class="metric-tile">
+          <span class="kicker">SOUTH ASIAN DATA GAP</span>
+          <div class="m-big" style="color:var(--amber)">18.8%</div>
+          <div class="m-sub">Carry untested alleles (*40, *54) — explains the ~81% ceiling</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- PERSISTENT SCOPE FOOTER -->
+  <footer class="app-footer">
+    <span>
+      <strong>Computational Research Benchmark</strong> · 1000 Genomes Reference Cohort (N = 992; Frozen <code>ext-v2.0</code>) ·
+      Evaluates pipeline &amp; assay design assumptions — <strong>not a clinical prescribing tool</strong>.
+    </span>
+    <span class="footer-ok">100% Offline · Zero External Calls</span>
+  </footer>
+
+  <!-- MODAL 1: MISSING DATA AUDIT -->
+  <div class="modal-bg hidden" id="missingModal">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3>Why Missing Data Audits Matter (Mode 1 vs. Mode 2)</h3>
+        <button class="modal-x" data-close="missingModal">✕</button>
+      </div>
+      <div class="modal-body">
+        <p class="modal-intro">
+          Standard sequencing files only list DNA letters that <em>differ</em> from the human reference genome. When a site is absent from the file, pharmacogenetic software cannot tell if it was normal or simply unread.
+        </p>
+        <div class="audit-compare">
+          <div class="audit-col audit-bad">
+            <span class="kicker">BEFORE AUDIT (VARIANT-ONLY FILE)</span>
+            <div class="audit-num">32.92%</div>
+            <p>Unambiguous <em>SLCO1B1</em> calls in South Asians. Nearly <strong>2 out of 3</strong> South Asian genomes collapsed into ambiguous tied calls.</p>
+          </div>
+          <div class="audit-col audit-good">
+            <span class="kicker">AFTER GRCh38 STRICT-MASK AUDIT</span>
+            <div class="audit-num">98.16%</div>
+            <p>Filled <strong>30 verified accessible sites</strong> as reference while honestly keeping <strong>4 repetitive <em>CYP2C19</em> sites</strong> as unknown (<code>./.</code>).</p>
+          </div>
+        </div>
+        <p class="modal-foot">
+          <strong>Extra Catch (GRCh38 *38 Trap):</strong> At <code>rs3758581</code>, GRCh38 uses a rare nucleotide (<code>A</code>) as reference while &gt;89% of South Asians carry <code>G</code>. Fixing this consensus restored clean targeted-panel benchmarking.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 2: STATISTICAL PROVENANCE -->
+  <div class="modal-bg hidden" id="evidenceModal">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3>Audited Results &amp; Statistical Provenance (Frozen ext-v2.0)</h3>
+        <button class="modal-x" data-close="evidenceModal">✕</button>
+      </div>
+      <div class="modal-body">
+        <table class="clean-table">
+          <thead><tr><th>Finding</th><th>Verified Number</th><th>Statistical / Pipeline Proof</th></tr></thead>
+          <tbody>
+            <tr><td>Phenotype-Callable Denominator</td><td><strong>431 SAS / 499 EUR</strong></td><td>Excludes 58 SAS unassigned/no-call genomes (<em>CYP2C19</em> *40, <em>SLCO1B1</em> *54, <code>rs11045852</code>)</td></tr>
+            <tr><td>Atorvastatin 40 → 80 mg Jump</td><td><strong>0.46% → 4.87% (10.6×)</strong></td><td>2/431 → 21/431 SAS · Fisher OR = 10.99, <strong>p = 5.38 × 10<sup>-5</sup></strong></td></tr>
+            <tr><td>Regional Divergence (80 mg)</td><td><strong>7.87% ITU vs 0.00% GIH</strong></td><td>7/89 Telugu vs 0/86 Gujarati · Fisher <strong>p = 0.0139</strong></td></tr>
+            <tr><td>Rosuvastatin (CPIC Table 5)</td><td><strong>0.70% SAS (40 mg)</strong></td><td>3/431 SAS (0.00% at 20 mg) · Requires combined <em>SLCO1B1</em> + <em>ABCG2</em> loss</td></tr>
+            <tr><td>4-Marker Panel Actionability</td><td><strong>80.91% SAS / 90.19% EUR</strong></td><td>Matches 5-marker clinical baseline (80.98% / 90.39%) · 20% fewer markers</td></tr>
+            <tr><td>Leak-Free LOCO Stability</td><td><strong>Jaccard = 0.8667</strong></td><td>5-fold leave-one-cohort-out with training-only variant filtering</td></tr>
+            <tr><td>Phase Removal Impact (| → /)</td><td><strong>0.00% SAS / 1.59% EUR</strong></td><td>CPIC activity score buffers SAS *5/*37 ↔ *1/*15; EUR *5/*14 shifts 8/503</td></tr>
+            <tr><td>Reproducibility Checksum</td><td><code>ext-v2.0</code> (21 files)</td><td>Snakemake pipeline · SHA-256 verified in <code>data_manifest_extension.tsv</code></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
