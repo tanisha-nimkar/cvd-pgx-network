@@ -312,3 +312,14 @@ formal_status: READY FOR WEEK 13 MANUSCRIPT DRAFTING
   1. Confirmed that Frontier k=4 achieves 100% clinical parity with AMP Tier 1 + statin proxies while reducing marker count from 5 to 4.
   2. Documented the 9.00% SLCO1B1 phenotype shift under phase loss in South Asians vs 1.99% in Europeans.
   3. Locked all Stage 3 results for master workflow automation.
+
+## Decision #12: Extension Study v2.0 Analytical Audit & Codebase Freeze
+- **Date:** 2026-11-27
+- **Status:** Resolved
+- **Decision:**
+  1. Audited complete-case denominators to separate diplotype-callable ($N_{\text{dip}} = 479$) from phenotype-callable ($N_{\text{pheno}} = 431$) cohorts, accounting for unassigned alleles (*CYP2C19* \*40, *SLCO1B1* \*54).
+  2. Incorporated Fisher's exact tests establishing statistical significance for the 10.6-fold atorvastatin dose jump ($p = 5.38 \times 10^{-5}$) and regional South Asian divergence ($p = 0.0139$).
+  3. Upgraded LOCO cross-validation to strict leak-free candidate filtering, confirming empirical mean Jaccard stability of $J = 0.8667$.
+  4. Corrected the GRCh38 inverted reference allele trap at `rs3758581` in Protocol 1, establishing true 80.91% actionability concordance for Frontier k=4 (matching the 5-marker baseline).
+  5. Corrected the phase-loss string bug, revealing that CPIC activity scores buffer diplotype swaps in South Asians (0.00% phenotype shift).
+  6. Re-generated all figures dynamically and locked release tag `ext-v2.0`.

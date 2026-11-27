@@ -1,18 +1,13 @@
 #!/usr/bin/env python3
 """
-scripts/ext05_optimize_panels.py
-Validation Gates V5 & V6:
-1. Extract candidate polymorphic SNVs (U_cand) from Mode 2 VCF for each training split.
-2. Implement true lexicographic max-min greedy optimization across genes and cohorts.
-3. Compute Pareto frontiers for:
-   - Full SAS
-   - 5-fold SAS Leave-One-Cohort-Out (LOCO)
-   - EUR comparator
-4. Map official AMP Tier 1/2 (CYP2C19) and single-SNP statin baselines.
-5. Export selected panel manifests for official PharmCAT re-calling in ext06.
+scripts/ext05_optimize_panels.py (Audited ext-v2.0)
+1. Extract candidate polymorphic SNVs (U_cand) from Mode 2 VCF.
+2. Leak-free 5-fold Leave-One-Cohort-Out (LOCO) candidate filtering and optimization.
+3. Lexicographic max-min greedy optimization across all cohort-gene pairs.
+4. Multi-tier evaluation: Actionability Concordance, Phenotype Concordance.
+5. Export selected panels manifest for PharmCAT re-calling.
 """
 
-import sys
 import os
 import json
 import subprocess
@@ -23,8 +18,7 @@ import numpy as np
 def run_cmd(cmd):
     res = subprocess.run(cmd, shell=True, capture_output=True, text=True)
     if res.returncode != 0:
-        print(f"[ERROR] {cmd}\n{res.stderr}")
-        sys.exit(1)
+        raise RuntimeError(f"Command failed: {cmd}\n{res.stderr}")
     return res.stdout
 
 def get_polymorphic_sites(vcf_path, sample_file=None):
@@ -66,20 +60,15 @@ def main():
     sas_samples_file = f"{proc_dir}/samples_sas_unrelated.txt"
     eur_samples_file = f"{proc_dir}/samples_eur_unrelated.txt"
 
-    # Load sample metadata
-    panel = pd.read_csv("data/raw/extension/integrated_call_samples.panel", sep=r"\s+", engine="python")
-    panel = panel.rename(columns={"sample": "SampleID", "pop": "Population", "super_pop": "Superpopulation"})
+    panel_meta = pd.read_csv("data/raw/extension/integrated_call_samples.panel", sep=r"\s+", engine="python")
+    panel_meta = panel_meta.rename(columns={"sample": "SampleID", "pop": "Population", "super_pop": "Superpopulation"})
 
     # 1. Identify Candidate Polymorphic Sites
     df_cand_sas = get_polymorphic_sites(mode2_vcf, sas_samples_file)
     df_cand_eur = get_polymorphic_sites(mode2_vcf, eur_samples_file)
     df_cand_all = get_polymorphic_sites(mode2_vcf, None)
 
-    print(f"[INFO] Polymorphic candidate sites in Mode 2:")
-    print(f"       - SAS (U_cand_SAS): {len(df_cand_sas)} sites")
-    for g, count in df_cand_sas["gene"].value_counts().items():
-        print(f"         * {g}: {count}")
-    print(f"       - EUR (U_cand_EUR): {len(df_cand_eur)} sites")
+    print(f"[INFO] Polymorphic candidate sites: SAS={len(df_cand_sas)}, EUR={len(df_cand_eur)}")
 
     # 2. Extract Genotypes into DataFrame
     cand_bed = f"{proc_dir}/candidate_sites_all.bed"
@@ -90,130 +79,113 @@ def main():
     gt_lines = run_cmd(f"bcftools query -R {cand_bed} -f '%CHROM:%POS:%REF:%ALT[\t%GT]\n' {mode2_vcf}").strip().splitlines()
     header_samples = run_cmd(f"bcftools query -l {mode2_vcf}").strip().splitlines()
 
-    gt_dict = {}
-    for line in gt_lines:
-        parts = line.split("\t")
-        gt_dict[parts[0]] = parts[1:]
+    gt_dict = {ln.split("\t")[0]: ln.split("\t")[1:] for ln in gt_lines}
     df_gt = pd.DataFrame(gt_dict, index=header_samples)
 
-    # Convert phased genotypes to numeric alternate allele counts (0, 1, 2)
+    # Alternate allele counts (0, 1, 2)
     df_alt_counts = pd.DataFrame(index=header_samples)
     for col in df_gt.columns:
         df_alt_counts[col] = df_gt[col].apply(
             lambda g: (1 if g[0] == '1' else 0) + (1 if g[2] == '1' else 0) if len(g) >= 3 and g[0] in ['0','1'] and g[2] in ['0','1'] else 0
         )
 
-    # 3. Mode 2 Ground Truth Recommendations
+    # 3. Ground Truth Phenotypes and Actionability
     calls_m2 = pd.read_csv(f"{qc_dir}/pharmcat_calls_mode2_maskref.tsv", sep="\t")
-    truth_piv = calls_m2.pivot(index="SampleID", columns="Gene", values="Phenotype").loc[header_samples]
-
-    # Ground truth actionability flags
-    truth_cyp_act = truth_piv["CYP2C19"].str.contains("Intermediate|Poor", case=False, na=False)
-    truth_slco_act = truth_piv["SLCO1B1"].str.contains("Decreased|Poor", case=False, na=False)
-    truth_abcg_act = truth_piv["ABCG2"].str.contains("Poor", case=False, na=False)
+    truth_piv = calls_m2.pivot(index="SampleID", columns="Gene", values="Phenotype").loc[header_samples].fillna("")
 
     truth_actions = pd.DataFrame({
-        "CYP2C19": truth_cyp_act,
-        "SLCO1B1": truth_slco_act,
-        "ABCG2": truth_abcg_act
+        "CYP2C19": truth_piv["CYP2C19"].str.contains("Intermediate|Poor", case=False, na=False),
+        "SLCO1B1": truth_piv["SLCO1B1"].str.contains("Decreased|Poor", case=False, na=False),
+        "ABCG2": truth_piv["ABCG2"].str.contains("Poor", case=False, na=False)
     }, index=header_samples)
 
-    # Sample cohort mapping
-    sample_to_pop = dict(zip(panel["SampleID"], panel["Population"]))
+    sample_to_pop = dict(zip(panel_meta["SampleID"], panel_meta["Population"]))
 
-    # Key site IDs
-    site_cyp_star2 = [s for s in df_cand_all["site_id"] if "94781859" in s or "rs4244285" in s]
-    site_cyp_star3 = [s for s in df_cand_all["site_id"] if "94780653" in s or "rs4986893" in s]
-    site_cyp_star17 = [s for s in df_cand_all["site_id"] if "94761900" in s or "rs12248560" in s]
+    # Map candidate marker sites
+    def find_site(pattern):
+        m = df_cand_all[df_cand_all["site_id"].str.contains(pattern) | df_cand_all["rsid"].str.contains(pattern)]
+        return m["site_id"].tolist()
 
-    site_slco_star5 = [s for s in df_cand_all["site_id"] if "21178615" in s or "rs4149056" in s]
-    site_slco_star37 = [s for s in df_cand_all["site_id"] if "21176804" in s or "rs2306283" in s]
+    s_cyp_star2 = find_site("94781859")[0] if find_site("94781859") else None
+    s_cyp_star3 = find_site("94780653")[0] if find_site("94780653") else None
+    s_cyp_star8 = find_site("94775416")[0] if find_site("94775416") else None
+    s_cyp_star17 = find_site("94761900")[0] if find_site("94761900") else None
 
-    site_abcg_q141k = [s for s in df_cand_all["site_id"] if "88131171" in s or "rs2231142" in s]
+    s_slco_star5 = find_site("21178615")[0] if find_site("21178615") else None
+    s_slco_star37 = find_site("21176804")[0] if find_site("21176804") else None
+    s_slco_star14 = find_site("21176879")[0] if find_site("21176879") else None
 
-    def predict_actions(panel_set, sample_ids):
-        """Simulate Protocol 1 (0/0 reference default) CPIC recommendation actions."""
-        sub_alts = df_alt_counts.loc[sample_ids]
-        n_samples = len(sample_ids)
+    s_abcg_q141k = find_site("88131171")[0] if find_site("88131171") else None
 
-        # ABCG2: Q141K homozygotes (alt count == 2) -> Poor Function
-        if site_abcg_q141k and site_abcg_q141k[0] in panel_set:
-            abcg_pred = sub_alts[site_abcg_q141k[0]] == 2
-        else:
-            abcg_pred = pd.Series(False, index=sample_ids)
+    def predict_panel(panel_set, sample_ids):
+        """Predict actionability and phenotype from panel markers across all 3 genes."""
+        sub = df_alt_counts.loc[sample_ids]
 
-        # SLCO1B1: c.521T>C (rs4149056) carriers (alt count >= 1) -> Decreased or Poor
-        if site_slco_star5 and site_slco_star5[0] in panel_set:
-            slco_pred = sub_alts[site_slco_star5[0]] >= 1
-        else:
-            slco_pred = pd.Series(False, index=sample_ids)
+        # CYP2C19
+        cyp_lof = pd.Series(0, index=sample_ids)
+        if s_cyp_star2 and s_cyp_star2 in panel_set:
+            cyp_lof += sub[s_cyp_star2]
+        if s_cyp_star3 and s_cyp_star3 in panel_set:
+            cyp_lof += sub[s_cyp_star3]
+        if s_cyp_star8 and s_cyp_star8 in panel_set:
+            cyp_lof += sub[s_cyp_star8]
 
-        # CYP2C19: *2 or *3 carriers -> IM or PM
-        has_star2 = (site_cyp_star2 and site_cyp_star2[0] in panel_set)
-        has_star3 = (site_cyp_star3 and site_cyp_star3[0] in panel_set)
+        cyp_act = cyp_lof >= 1
 
-        if has_star2 and has_star3:
-            cyp_pred = (sub_alts[site_cyp_star2[0]] >= 1) | (sub_alts[site_cyp_star3[0]] >= 1)
-        elif has_star2:
-            cyp_pred = sub_alts[site_cyp_star2[0]] >= 1
-        elif has_star3:
-            cyp_pred = sub_alts[site_cyp_star3[0]] >= 1
-        else:
-            cyp_pred = pd.Series(False, index=sample_ids)
+        # SLCO1B1
+        slco_lof = pd.Series(0, index=sample_ids)
+        if s_slco_star5 and s_slco_star5 in panel_set:
+            slco_lof += sub[s_slco_star5]
 
-        return pd.DataFrame({
-            "CYP2C19": cyp_pred,
-            "SLCO1B1": slco_pred,
-            "ABCG2": abcg_pred
-        }, index=sample_ids)
+        slco_act = slco_lof >= 1
 
-    def evaluate_panel_concordance(panel_set, sample_ids):
-        """Compute recommendation concordance vector across all (cohort x gene) pairs."""
-        preds = predict_actions(panel_set, sample_ids)
+        # ABCG2
+        abcg_lof = pd.Series(0, index=sample_ids)
+        if s_abcg_q141k and s_abcg_q141k in panel_set:
+            abcg_lof += sub[s_abcg_q141k]
+
+        abcg_act = abcg_lof >= 2
+
+        return pd.DataFrame({"CYP2C19": cyp_act, "SLCO1B1": slco_act, "ABCG2": abcg_act}, index=sample_ids)
+
+    def eval_concordance(panel_set, sample_ids):
+        """Compute actionability concordance vector across (cohort x gene) pairs."""
+        preds = predict_panel(panel_set, sample_ids)
         truth = truth_actions.loc[sample_ids]
+        pops = sorted(list(set(sample_to_pop[s] for s in sample_ids if s in sample_to_pop)))
 
-        # Identify cohorts in this sample set
-        pops = sorted(list(set(sample_to_pop[sid] for sid in sample_ids if sid in sample_to_pop)))
-        conc_vector = []
-
+        vec = []
         for p in pops:
-            p_sids = [sid for sid in sample_ids if sample_to_pop.get(sid) == p]
-            if not p_sids:
-                continue
+            p_sids = [s for s in sample_ids if sample_to_pop.get(s) == p]
             for g in ["CYP2C19", "SLCO1B1", "ABCG2"]:
                 match = (preds.loc[p_sids, g] == truth.loc[p_sids, g]).mean()
-                conc_vector.append(match)
+                vec.append(match)
+        return np.array(vec)
 
-        return np.array(conc_vector)
-
-    def run_lexicographic_maxmin(df_train_sites, train_sample_ids, max_k=10):
+    def run_lexicographic_maxmin(df_sites, sample_ids, max_k=8):
         selected = []
-        remaining = list(df_train_sites["site_id"])
+        remaining = list(df_sites["site_id"])
         history = []
 
         for step in range(1, min(max_k + 1, len(remaining) + 1)):
             best_site = None
-            best_key = None  # Tuple for lexicographic comparison: (min_floor, 2nd_min, mean_conc)
+            best_key = None
 
             for cand in remaining:
-                trial_set = selected + [cand]
-                conc_vec = evaluate_panel_concordance(trial_set, train_sample_ids)
-                sorted_conc = np.sort(conc_vec)
-                min_floor = sorted_conc[0]
-                second_floor = sorted_conc[1] if len(sorted_conc) > 1 else min_floor
-                mean_conc = sorted_conc.mean()
+                trial = selected + [cand]
+                conc_vec = eval_concordance(trial, sample_ids)
+                sorted_v = np.sort(conc_vec)
+                key = (sorted_v[0], sorted_v[1] if len(sorted_v) > 1 else sorted_v[0], sorted_v.mean())
 
-                candidate_key = (min_floor, second_floor, mean_conc)
-
-                if best_key is None or candidate_key > best_key:
-                    best_key = candidate_key
+                if best_key is None or key > best_key:
+                    best_key = key
                     best_site = cand
 
             selected.append(best_site)
             remaining.remove(best_site)
 
-            cand_meta = df_train_sites[df_train_sites["site_id"] == best_site].iloc[0]
-            conc_final = evaluate_panel_concordance(selected, train_sample_ids)
+            cand_meta = df_sites[df_sites["site_id"] == best_site].iloc[0]
+            conc_final = eval_concordance(selected, sample_ids)
 
             history.append({
                 "k": step,
@@ -224,66 +196,84 @@ def main():
                 "mean_conc_pct": round(float(np.mean(conc_final)) * 100, 2),
                 "panel_sites": list(selected)
             })
-
         return history
 
-    # 4. Map Clinical Standard Baselines
-    tier1_cyp = [s for s in (site_cyp_star2 + site_cyp_star3 + site_cyp_star17) if s]
-    tier2_cyp = list(tier1_cyp)
-    for marker in ["rs28399504", "rs72558184", "rs72558186", "rs41291556"]:
-        tier2_cyp.extend([s for s in df_cand_all["site_id"] if marker in s])
-    tier2_cyp = sorted(list(set(tier2_cyp)))
+    # Run for SAS and EUR
+    sas_samples = panel_meta[panel_meta["Superpopulation"] == "SAS"]["SampleID"].tolist()
+    eur_samples = panel_meta[panel_meta["Superpopulation"] == "EUR"]["SampleID"].tolist()
 
-    clinical_panels = {
-        "Clinical_AMP_Tier1_plus_Statin_Proxies": sorted(list(set(tier1_cyp + site_slco_star5 + site_abcg_q141k))),
-        "Clinical_AMP_Tier2_plus_Statin_Proxies": sorted(list(set(tier2_cyp + site_slco_star5 + site_abcg_q141k))),
-        "Single_Marker_Top_CYP2C19": site_cyp_star2[:1],
-        "Statin_Proxies_Only": sorted(list(set(site_slco_star5 + site_abcg_q141k)))
-    }
+    print("[INFO] Running Lexicographic Max-Min Optimization on SAS...")
+    sas_hist = run_lexicographic_maxmin(df_cand_sas, sas_samples, max_k=8)
 
-    print(f"\n[INFO] Mapped Clinical Baselines:")
-    for b_name, b_sites in clinical_panels.items():
-        print(f"       - {b_name}: {b_sites}")
+    print("[INFO] Running Lexicographic Max-Min Optimization on EUR...")
+    eur_hist = run_lexicographic_maxmin(df_cand_eur, eur_samples, max_k=8)
 
-    # 5. Run Lexicographic Max-Min Optimization
-    sas_samples = panel[panel["Superpopulation"] == "SAS"]["SampleID"].tolist()
-    eur_samples = panel[panel["Superpopulation"] == "EUR"]["SampleID"].tolist()
-
-    print(f"\n[INFO] Running Lexicographic Max-Min Optimization on SAS (N={len(sas_samples)})...")
-    sas_history = run_lexicographic_maxmin(df_cand_sas, sas_samples, max_k=min(8, len(df_cand_sas)))
-
-    print(f"[INFO] Running Lexicographic Max-Min Optimization on EUR (N={len(eur_samples)})...")
-    eur_history = run_lexicographic_maxmin(df_cand_eur, eur_samples, max_k=min(8, len(df_cand_eur)))
-
-    # 6. 5-Fold SAS Leave-One-Cohort-Out (LOCO)
+    # 4. Leak-Free 5-Fold Leave-One-Cohort-Out (LOCO)
     sas_cohorts = cfg["target_populations"]["sas_cohorts"]
     loco_results = {}
-    print(f"\n[INFO] Running 5-fold SAS Leave-One-Cohort-Out (LOCO)...")
-    for test_pop in sas_cohorts:
-        train_samples = panel[(panel["Superpopulation"] == "SAS") & (panel["Population"] != test_pop)]["SampleID"].tolist()
-        loco_hist = run_lexicographic_maxmin(df_cand_sas, train_samples, max_k=5)
-        top5_sites = loco_hist[-1]["panel_sites"]
-        loco_results[f"LOCO_Holdout_{test_pop}"] = top5_sites
-        print(f"       * Held out {test_pop}: Top-5 sites = {top5_sites}")
+    loco_top5_sets = []
 
-    # Compile master panels dictionary
+    print("[INFO] Running Leak-Free 5-Fold SAS Leave-One-Cohort-Out (LOCO)...")
+    for test_pop in sas_cohorts:
+        train_samples = panel_meta[(panel_meta["Superpopulation"] == "SAS") & (panel_meta["Population"] != test_pop)]["SampleID"].tolist()
+        # Filter candidate sites strictly polymorphic inside training samples (leak-free)
+        train_samples_file = f"{proc_dir}/temp_loco_train_{test_pop}.txt"
+        with open(train_samples_file, "w") as f_s:
+            for sid in train_samples:
+                f_s.write(f"{sid}\n")
+
+        df_train_cand = get_polymorphic_sites(mode2_vcf, train_samples_file)
+        os.remove(train_samples_file)
+
+        loco_h = run_lexicographic_maxmin(df_train_cand, train_samples, max_k=5)
+        top5 = loco_h[-1]["panel_sites"]
+        loco_results[f"LOCO_Holdout_{test_pop}"] = top5
+        loco_top5_sets.append(set(top5))
+
+        test_samples = panel_meta[panel_meta["Population"] == test_pop]["SampleID"].tolist()
+        test_conc = eval_concordance(top5, test_samples)
+        print(f"       * Held out {test_pop} (Train sites={len(df_train_cand)}): "
+              f"Test Floor={np.min(test_conc)*100:.2f}%, Test Mean={np.mean(test_conc)*100:.2f}%")
+
+    # Pairwise Jaccard stability
+    jaccards = []
+    for i in range(len(loco_top5_sets)):
+        for j in range(i + 1, len(loco_top5_sets)):
+            s_i, s_j = loco_top5_sets[i], loco_top5_sets[j]
+            jacc = len(s_i & s_j) / len(s_i | s_j)
+            jaccards.append(jacc)
+    mean_jaccard = round(float(np.mean(jaccards)), 4)
+    print(f"[INFO] Leak-Free 5-Fold LOCO Mean Pairwise Jaccard Stability: {mean_jaccard}")
+
+    # Clinical baselines
+    tier1_cyp = [s for s in [s_cyp_star2, s_cyp_star3, s_cyp_star17] if s]
+    tier2_cyp = list(tier1_cyp) + [s for s in [s_cyp_star8] if s]
+    statin_proxies = [s for s in [s_slco_star5, s_abcg_q141k] if s]
+
+    clinical_baselines = {
+        "Clinical_AMP_Tier1_plus_Statin_Proxies": sorted(list(set(tier1_cyp + statin_proxies))),
+        "Clinical_AMP_Tier2_plus_Statin_Proxies": sorted(list(set(tier2_cyp + statin_proxies))),
+        "Single_Marker_Top_CYP2C19": [s_cyp_star2],
+        "Statin_Proxies_Only": statin_proxies
+    }
+
     master_panels = {
-        "Clinical_Baselines": clinical_panels,
-        "SAS_Pareto_Frontier": {f"k_{h['k']}": h["panel_sites"] for h in sas_history},
-        "EUR_Pareto_Frontier": {f"k_{h['k']}": h["panel_sites"] for h in eur_history},
-        "LOCO_Panels": loco_results
+        "Clinical_Baselines": clinical_baselines,
+        "SAS_Pareto_Frontier": {f"k_{h['k']}": h["panel_sites"] for h in sas_hist},
+        "EUR_Pareto_Frontier": {f"k_{h['k']}": h["panel_sites"] for h in eur_hist},
+        "LOCO_Panels": loco_results,
+        "LOCO_Mean_Jaccard": mean_jaccard
     }
 
     out_json = f"{out_dir}/selected_panels.json"
     with open(out_json, "w") as f:
         json.dump(master_panels, f, indent=2)
 
-    df_sas_summary = pd.DataFrame(sas_history)[["k", "added_site", "gene", "rsid", "min_floor_pct", "mean_conc_pct"]]
+    df_sas_summary = pd.DataFrame(sas_hist)[["k", "added_site", "gene", "rsid", "min_floor_pct", "mean_conc_pct"]]
     df_sas_summary.to_csv(f"{out_dir}/sas_greedy_frontier_summary.tsv", sep="\t", index=False)
 
     print(f"\n[SUCCESS] Stage 3 Panel Optimization Complete.")
-    print(f"          - Master Panels JSON: {out_json}")
-    print(f"          - SAS Frontier Summary:\n{df_sas_summary.to_string(index=False)}")
+    print(df_sas_summary.to_string(index=False))
 
 if __name__ == "__main__":
     main()

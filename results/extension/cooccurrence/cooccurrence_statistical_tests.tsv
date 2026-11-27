@@ -1,0 +1,4 @@
+Test	Odds_Ratio	P_Value	Significant
+SAS Dose Jump (40mg vs 80mg)	10.99	5.38e-05	True
+SAS Regional Divergence (ITU vs GIH @ 80mg)	Inf	0.0139	True
+Superpopulation (EUR vs SAS @ 80mg)	1.47	0.2133	False

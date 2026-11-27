@@ -1,29 +1,29 @@
-Panel	Protocol	Superpopulation	Total_Calls	Diplotype_Concordance_Pct	Phenotype_Concordance_Pct	Uncalled_Rate_Pct
-Baseline_AMP_Tier1_plus_Statin_Proxies	Protocol_1_Assay_Sim	EUR	1509	44.8	78.13	20.54
-Baseline_AMP_Tier1_plus_Statin_Proxies	Protocol_1_Assay_Sim	SAS	1467	40.9	71.3	25.22
-Baseline_AMP_Tier1_plus_Statin_Proxies	Protocol_2_Strict_Missing	EUR	1509	33.73	33.73	0.0
-Baseline_AMP_Tier1_plus_Statin_Proxies	Protocol_2_Strict_Missing	SAS	1467	38.79	38.79	0.0
-Baseline_Single_Marker_CYP2C19_star2	Protocol_1_Assay_Sim	EUR	1509	38.1	62.29	9.28
-Baseline_Single_Marker_CYP2C19_star2	Protocol_1_Assay_Sim	SAS	1467	34.36	62.37	18.81
-Baseline_Single_Marker_CYP2C19_star2	Protocol_2_Strict_Missing	EUR	1509	0.4	0.4	66.67
-Baseline_Single_Marker_CYP2C19_star2	Protocol_2_Strict_Missing	SAS	1467	5.04	5.04	66.67
-Frontier_k1	Protocol_1_Assay_Sim	EUR	1509	38.1	62.29	9.28
-Frontier_k1	Protocol_1_Assay_Sim	SAS	1467	34.36	62.37	18.81
-Frontier_k1	Protocol_2_Strict_Missing	EUR	1509	0.4	0.4	66.67
-Frontier_k1	Protocol_2_Strict_Missing	SAS	1467	5.04	5.04	66.67
-Frontier_k2	Protocol_1_Assay_Sim	EUR	1509	38.9	72.23	9.28
-Frontier_k2	Protocol_1_Assay_Sim	SAS	1467	34.56	64.96	18.81
-Frontier_k2	Protocol_2_Strict_Missing	EUR	1509	0.4	0.4	33.33
-Frontier_k2	Protocol_2_Strict_Missing	SAS	1467	5.04	5.04	33.33
-Frontier_k3	Protocol_1_Assay_Sim	EUR	1509	38.9	72.23	9.28
-Frontier_k3	Protocol_1_Assay_Sim	SAS	1467	34.56	64.96	19.22
-Frontier_k3	Protocol_2_Strict_Missing	EUR	1509	0.4	0.4	33.33
-Frontier_k3	Protocol_2_Strict_Missing	SAS	1467	5.45	5.45	33.33
-Frontier_k4	Protocol_1_Assay_Sim	EUR	1509	44.8	78.13	9.28
-Frontier_k4	Protocol_1_Assay_Sim	SAS	1467	40.9	71.3	19.22
-Frontier_k4	Protocol_2_Strict_Missing	EUR	1509	33.73	33.73	0.0
-Frontier_k4	Protocol_2_Strict_Missing	SAS	1467	38.79	38.79	0.0
-Frontier_k5	Protocol_1_Assay_Sim	EUR	1509	44.8	78.13	20.54
-Frontier_k5	Protocol_1_Assay_Sim	SAS	1467	40.9	71.3	25.22
-Frontier_k5	Protocol_2_Strict_Missing	EUR	1509	33.73	33.73	0.0
-Frontier_k5	Protocol_2_Strict_Missing	SAS	1467	38.79	38.79	0.0
+Panel	Protocol	Superpopulation	Total_Calls	Diplotype_Concordance_Pct	Phenotype_Concordance_Pct	Actionability_Concordance_Pct	Uncalled_Rate_Pct
+Baseline_AMP_Tier1_plus_Statin_Proxies	Protocol_1_Assay_Sim	EUR	1509	64.68	89.33	90.39	9.28
+Baseline_AMP_Tier1_plus_Statin_Proxies	Protocol_1_Assay_Sim	SAS	1467	50.65	77.51	80.98	18.81
+Baseline_AMP_Tier1_plus_Statin_Proxies	Protocol_2_Strict_Missing	EUR	1509	33.73	33.73	65.28	0.0
+Baseline_AMP_Tier1_plus_Statin_Proxies	Protocol_2_Strict_Missing	SAS	1467	38.79	38.79	62.78	0.0
+Baseline_Single_Marker_CYP2C19_star2	Protocol_1_Assay_Sim	EUR	1509	47.71	62.29	80.05	9.28
+Baseline_Single_Marker_CYP2C19_star2	Protocol_1_Assay_Sim	SAS	1467	38.85	62.37	77.98	18.81
+Baseline_Single_Marker_CYP2C19_star2	Protocol_2_Strict_Missing	EUR	1509	0.4	0.4	33.07	66.67
+Baseline_Single_Marker_CYP2C19_star2	Protocol_2_Strict_Missing	SAS	1467	5.04	5.04	32.45	66.67
+Frontier_k1	Protocol_1_Assay_Sim	EUR	1509	47.71	62.29	80.05	9.28
+Frontier_k1	Protocol_1_Assay_Sim	SAS	1467	38.85	62.37	77.98	18.81
+Frontier_k1	Protocol_2_Strict_Missing	EUR	1509	0.4	0.4	33.07	66.67
+Frontier_k1	Protocol_2_Strict_Missing	SAS	1467	5.04	5.04	32.45	66.67
+Frontier_k2	Protocol_1_Assay_Sim	EUR	1509	48.51	72.23	89.99	9.28
+Frontier_k2	Protocol_1_Assay_Sim	SAS	1467	39.06	64.96	80.44	18.81
+Frontier_k2	Protocol_2_Strict_Missing	EUR	1509	0.4	0.4	43.07	33.33
+Frontier_k2	Protocol_2_Strict_Missing	SAS	1467	5.04	5.04	35.04	33.33
+Frontier_k3	Protocol_1_Assay_Sim	EUR	1509	48.51	72.23	89.99	9.28
+Frontier_k3	Protocol_1_Assay_Sim	SAS	1467	39.2	65.37	80.85	18.81
+Frontier_k3	Protocol_2_Strict_Missing	EUR	1509	0.4	0.4	43.07	33.33
+Frontier_k3	Protocol_2_Strict_Missing	SAS	1467	5.45	5.45	35.45	33.33
+Frontier_k4	Protocol_1_Assay_Sim	EUR	1509	48.64	72.43	90.19	9.28
+Frontier_k4	Protocol_1_Assay_Sim	SAS	1467	39.26	65.44	80.91	18.81
+Frontier_k4	Protocol_2_Strict_Missing	EUR	1509	0.4	0.4	43.27	33.33
+Frontier_k4	Protocol_2_Strict_Missing	SAS	1467	5.45	5.45	35.51	33.33
+Frontier_k5	Protocol_1_Assay_Sim	EUR	1509	54.54	78.33	90.59	9.28
+Frontier_k5	Protocol_1_Assay_Sim	SAS	1467	45.6	71.78	81.05	18.81
+Frontier_k5	Protocol_2_Strict_Missing	EUR	1509	33.73	33.73	76.61	0.0
+Frontier_k5	Protocol_2_Strict_Missing	SAS	1467	38.79	38.79	68.85	0.0

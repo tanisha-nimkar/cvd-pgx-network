@@ -1,5 +1,5 @@
-Superpopulation	Gene	N_Samples	Phase_Induced_Ambiguity_Count	Phase_Induced_Ambiguity_Pct	Phenotype_Shift_Count	Phenotype_Shift_Pct
-EUR	CYP2C19	503	0	0.0	0	0.0
-EUR	SLCO1B1	503	9	1.79	10	1.99
-SAS	CYP2C19	489	0	0.0	14	2.86
-SAS	SLCO1B1	489	0	0.0	44	9.0
+Superpopulation	Gene	N_Samples	Diplotype_Change_Count	Diplotype_Change_Pct	Phase_Induced_Ambiguity_Count	Phase_Induced_Ambiguity_Pct	Phenotype_Shift_Count	Phenotype_Shift_Pct
+EUR	CYP2C19	503	1	0.2	0	0.0	0	0.0
+EUR	SLCO1B1	503	14	2.78	9	1.79	8	1.59
+SAS	CYP2C19	489	0	0.0	0	0.0	0	0.0
+SAS	SLCO1B1	489	1	0.2	0	0.0	0	0.0
