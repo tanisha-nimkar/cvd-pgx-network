@@ -1,29 +1,21 @@
-/* =========================================================================
-   THEME VARIABLES: DARK THEME (DEFAULT) & LIGHT THEME OVERRIDES
-   ========================================================================= */
 :root, [data-theme="dark"] {
-  --bg: #18181b;          /* Matte charcoal */
-  --surface: #222227;     /* Soft dark grey cards */
-  --surface-2: #2b2b32;   /* Elevated controls */
+  --bg: #18181b;
+  --surface: #222227;
+  --surface-2: #2b2b32;
   --border: #3a3a44;
   --border-hi: #52525f;
-
-  --ink: #f4f4f5;         /* High-contrast off-white */
+  --ink: #f4f4f5;
   --ink-muted: #b4b4c0;
   --ink-dim: #8a8a99;
-
   --teal: #2dd4bf;
   --teal-bg: rgba(45, 212, 191, 0.12);
   --teal-bd: rgba(45, 212, 191, 0.35);
-
   --crimson: #fb7185;
   --crimson-bg: rgba(251, 113, 133, 0.14);
   --crimson-bd: rgba(251, 113, 133, 0.45);
-
   --amber: #fbbf24;
   --amber-bg: rgba(251, 191, 36, 0.12);
   --amber-bd: rgba(251, 191, 36, 0.38);
-
   --blue: #38bdf8;
   --radius: 12px;
   --radius-sm: 8px;
@@ -32,28 +24,23 @@
 }
 
 [data-theme="light"] {
-  --bg: #f4f4f5;          /* Soft neutral light zinc (kills outdoor glare) */
-  --surface: #ffffff;     /* Crisp white cards */
-  --surface-2: #e4e4e7;   /* Elevated light controls */
+  --bg: #f4f4f5;
+  --surface: #ffffff;
+  --surface-2: #e4e4e7;
   --border: #d4d4d8;
   --border-hi: #a1a1aa;
-
-  --ink: #09090b;         /* Deep high-contrast ink */
+  --ink: #09090b;
   --ink-muted: #52525b;
   --ink-dim: #71717a;
-
   --teal: #0d9488;
   --teal-bg: rgba(13, 148, 136, 0.10);
   --teal-bd: rgba(13, 148, 136, 0.35);
-
   --crimson: #e11d48;
   --crimson-bg: rgba(225, 29, 72, 0.10);
   --crimson-bd: rgba(225, 29, 72, 0.35);
-
   --amber: #d97706;
   --amber-bg: rgba(217, 119, 6, 0.10);
   --amber-bd: rgba(217, 119, 6, 0.35);
-
   --blue: #0284c7;
 }
 
@@ -71,7 +58,6 @@ html, body {
   transition: background-color 0.2s ease, color 0.2s ease;
 }
 
-/* HEADER */
 .app-header {
   background: var(--surface);
   border-bottom: 1px solid var(--border);
@@ -103,7 +89,6 @@ html, body {
 .btn-teal-outline { border-color: var(--teal-bd); color: var(--teal); background: var(--teal-bg); }
 .btn-teal-outline:hover { background: rgba(45, 212, 191, 0.2); }
 
-/* BADGES */
 .badge {
   display: inline-flex;
   align-items: center;
@@ -118,7 +103,6 @@ html, body {
 .badge-slot { border-style: dashed; color: var(--ink); cursor: pointer; }
 .badge-slot:hover { background: var(--surface-2); }
 
-/* MAIN WORKSPACE */
 .workspace {
   max-width: 1460px;
   margin: 0 auto;
@@ -157,7 +141,6 @@ html, body {
 }
 .muted-inline { font-size: 11px; color: var(--ink-dim); }
 
-/* COHORT SELECTOR */
 .cohort-block { margin-bottom: 12px; }
 .cohort-group-label {
   display: flex;
@@ -206,7 +189,6 @@ html, body {
 .ct-code { font-size: 13px; font-weight: 750; }
 .ct-name { font-size: 11px; color: var(--ink-muted); margin-top: 1px; }
 
-/* DOSE BLOCK */
 .dose-block { margin-bottom: 12px; }
 .dose-top {
   display: flex;
@@ -262,7 +244,6 @@ html, body {
 .d-mg { font-size: 17px; font-weight: 800; }
 .d-sub { font-size: 11.5px; color: var(--ink-muted); }
 
-/* FRIENDLY RESULT CARD */
 .result-card {
   border-radius: var(--radius-sm);
   padding: 13px 15px;
@@ -305,7 +286,6 @@ html, body {
 .res-interp { margin: 0; font-size: 12.8px; color: var(--ink); line-height: 1.48; }
 .res-meta { margin: 6px 0 0; font-size: 11.5px; color: var(--ink-muted); }
 
-/* UNPOOLED MINI BARS */
 .unpooled-mini {
   background: var(--bg);
   border: 1px solid var(--border);
@@ -332,7 +312,6 @@ html, body {
 .mb-fill { height: 100%; border-radius: 999px; background: var(--crimson); transition: width 0.25s ease; }
 .mb-val { text-align: right; font-variant-numeric: tabular-nums; font-weight: 650; }
 
-/* ECONOMICS BOX */
 .econ-box {
   background: var(--bg);
   border: 1px solid var(--border);
@@ -350,7 +329,6 @@ html, body {
 .econ-desc { font-size: 11px; color: var(--ink-muted); }
 .econ-vs { font-size: 10.5px; font-weight: 800; color: var(--ink-dim); }
 
-/* RIGHT PANEL: 3D VIEWPORT */
 .mode-switch {
   display: inline-flex;
   background: var(--bg);
@@ -465,7 +443,6 @@ html, body {
 .ppill.active { background: var(--amber); color: #18181b; border-color: var(--amber); font-weight: 700; }
 .phase-note { font-size: 11.5px; color: var(--teal); }
 
-/* CLICKABLE MARKER PILLS & DETAIL CARD */
 .marker-pills {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -501,7 +478,6 @@ html, body {
 .mc-plain { margin: 0 0 4px; font-size: 12.8px; color: var(--ink); }
 .mc-sci { margin: 0; font-size: 11.5px; color: var(--ink-muted); }
 
-/* METRIC TRIO */
 .metric-trio {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -518,7 +494,6 @@ html, body {
 .m-unit { font-size: 11px; font-weight: 600; color: var(--ink-muted); }
 .m-sub { font-size: 11px; color: var(--ink-muted); line-height: 1.35; }
 
-/* FOOTER */
 .app-footer {
   position: fixed;
   bottom: 0;
@@ -537,7 +512,6 @@ html, body {
 }
 .footer-ok { font-weight: 650; color: var(--teal); }
 
-/* MODALS */
 .hidden { display: none !important; }
 .modal-bg {
   position: fixed;
@@ -584,10 +558,6 @@ html, body {
 .clean-table { width: 100%; border-collapse: collapse; font-size: 12px; }
 .clean-table th, .clean-table td { padding: 7px 8px; border-bottom: 1px solid var(--border); text-align: left; }
 .clean-table th { background: var(--bg); color: var(--ink-muted); font-size: 11px; }
-
-.pitch-row { display: grid; grid-template-columns: 78px 1fr; gap: 10px; padding: 9px 0; border-bottom: 1px solid var(--border); font-size: 12.5px; }
-.pitch-row:last-child { border-bottom: none; }
-.ptime { font-family: var(--font-mono); font-size: 11px; font-weight: 700; color: var(--teal); }
 
 @media (max-width: 1000px) {
   .workspace { grid-template-columns: 1fr; }

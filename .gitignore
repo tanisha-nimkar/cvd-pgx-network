@@ -37,3 +37,4 @@ data/processed/extension/
 *.fa
 *.fa.fai
 pharmcat.log
+*.log

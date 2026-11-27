@@ -1,7 +1,6 @@
 (() => {
   "use strict";
 
-  // Audited ext-v2.0 Cohort Dataset (Phenotype-Callable Complete Cases)
   const COHORTS = {
     ITU: {
       name: "Telugu (ITU)",
@@ -112,7 +111,6 @@
     }
   };
 
-  // The 4 Essential Markers
   const MARKERS = [
     {
       short: "CYP2C19 *2",
@@ -160,7 +158,6 @@
     }
   ];
 
-  // App State
   const state = {
     theme: localStorage.getItem("avs_theme") || "dark",
     cohort: "ITU",
@@ -171,12 +168,8 @@
     selectedMarker: 2
   };
 
-  // Apply initial theme attribute to <html>
   document.documentElement.setAttribute("data-theme", state.theme);
 
-  // =========================================================================
-  // THEME SWITCHER LOGIC
-  // =========================================================================
   const themeBtn = document.getElementById("themeBtn");
   const themeIcon = document.getElementById("themeIcon");
   const themeLabel = document.getElementById("themeLabel");
@@ -187,8 +180,6 @@
     themeIcon.textContent = isDark ? "☀️" : "🌙";
     themeLabel.textContent = isDark ? "Light Mode" : "Dark Mode";
     localStorage.setItem("avs_theme", state.theme);
-
-    // Recalibrate Three.js Scene for the active theme
     updateThreeTheme(isDark);
   }
 
@@ -197,9 +188,6 @@
     updateThemeUI();
   });
 
-  // =========================================================================
-  // LEFT PANEL RENDERING
-  // =========================================================================
   function renderLeftPanel() {
     document.querySelectorAll(".cohort-tile").forEach(btn => {
       btn.classList.toggle("active", btn.dataset.cohort === state.cohort);
@@ -292,9 +280,6 @@
     });
   });
 
-  // =========================================================================
-  // MARKER PILLS & EXPLANATION
-  // =========================================================================
   function renderMarkerUI() {
     const pills = document.getElementById("markerPills");
     pills.innerHTML = MARKERS.map((m, i) => `
@@ -320,9 +305,6 @@
       <p class="mc-sci"><strong>Molecular mechanism:</strong> ${m.sci}</p>`;
   }
 
-  // =========================================================================
-  // THREE.JS 3D DNA HELIX (THEME-ADAPTIVE)
-  // =========================================================================
   const container = document.getElementById("threeContainer");
   const scene = new THREE.Scene();
   scene.background = new THREE.Color(state.theme === "dark" ? 0x111115 : 0xf1f5f9);
@@ -388,7 +370,6 @@
   const tube2 = new THREE.Mesh(new THREE.TubeGeometry(curve2, 72, 0.095, 8, false), tube2Mat);
   helixGroup.add(tube1, tube2);
 
-  // 4 Essential Panel Markers
   const panelGeo = new THREE.SphereGeometry(0.36, 20, 20);
   const markerMeshes = [];
   MARKERS.forEach((m, idx) => {
@@ -405,7 +386,6 @@
     markerMeshes.push(mesh);
   });
 
-  // 67 Dropped Sequencing Sites (Bright Amber)
   const extraGeo = new THREE.SphereGeometry(0.20, 14, 14);
   const extraMat = new THREE.MeshStandardMaterial({
     color: 0xfbbf24,
@@ -426,7 +406,6 @@
     extra71Meshes.push(dot);
   }
 
-  // Phase Partner SLCO1B1 *37
   const phase37Mat = new THREE.MeshStandardMaterial({
     color: 0xfde047,
     emissive: 0xeab308,
@@ -450,7 +429,6 @@
     });
   }
 
-  // Theme adapter for Three.js
   function updateThreeTheme(isDark) {
     scene.background.setHex(isDark ? 0x111115 : 0xf1f5f9);
     rungMat.color.setHex(isDark ? 0x3f3f4a : 0xcbd5e1);
@@ -459,7 +437,6 @@
     ambLight.intensity = isDark ? 0.8 : 1.0;
   }
 
-  // Drag-to-rotate & zoom
   let dragging = false, px = 0, py = 0, autoSpin = true;
   container.addEventListener("mousedown", e => {
     dragging = true; px = e.clientX; py = e.clientY; autoSpin = false;
@@ -476,7 +453,6 @@
     camera.position.z = Math.min(25, Math.max(12, camera.position.z + e.deltaY * 0.01));
   }, { passive: false });
 
-  // Raycasting click
   const raycaster = new THREE.Raycaster();
   const pointer = new THREE.Vector2();
   container.addEventListener("click", e => {
@@ -508,7 +484,6 @@
     renderer.setSize(container.clientWidth, container.clientHeight);
   });
 
-  // Mode toggles
   document.querySelectorAll("#helixModeBtns .mode-btn").forEach(btn => {
     btn.addEventListener("click", () => {
       state.helixMode = btn.dataset.hmode;
@@ -522,7 +497,6 @@
     });
   });
 
-  // Phasing toggles
   document.querySelectorAll(".ppill").forEach(btn => {
     btn.addEventListener("click", () => {
       state.phaseMode = btn.dataset.ph;
@@ -552,7 +526,6 @@
     });
   });
 
-  // Slot code & modals
   const slotBadge = document.getElementById("slotBadge");
   const savedSlot = localStorage.getItem("avs_slot_code");
   if (savedSlot) slotBadge.textContent = `Slot #${savedSlot}`;
@@ -584,7 +557,6 @@
     if (e.key === "Escape") document.querySelectorAll(".modal-bg").forEach(m => m.classList.add("hidden"));
   });
 
-  // Initial Render
   updateThemeUI();
   renderLeftPanel();
   renderMarkerUI();

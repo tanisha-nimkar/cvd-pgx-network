@@ -8,7 +8,6 @@
   <script src="vendor/three.min.js"></script>
 </head>
 <body>
-  <!-- HEADER (Strict Zero-Identity Compliance) -->
   <header class="app-header">
     <div class="header-main">
       <div class="title-row">
@@ -22,7 +21,6 @@
       </p>
     </div>
     <div class="header-actions">
-      <!-- Light / Dark Theme Switcher -->
       <button class="btn-outline" id="themeBtn" type="button" title="Switch Light/Dark Mode">
         <span id="themeIcon">☀️</span> <span id="themeLabel">Light Mode</span>
       </button>
@@ -31,12 +29,7 @@
     </div>
   </header>
 
-  <!-- MAIN DUAL-PANEL WORKSPACE -->
   <main class="workspace">
-
-    <!-- ============================================================== -->
-    <!-- LEFT PANEL: INTERACTIVE COHORT & DOSE BENCHMARK                -->
-    <!-- ============================================================== -->
     <section class="panel">
       <div class="panel-head">
         <div>
@@ -46,7 +39,6 @@
         <span class="badge badge-neutral">Reference Genomes (Not Patients)</span>
       </div>
 
-      <!-- Schematic Ancestry Selector -->
       <div class="cohort-block">
         <div class="cohort-group-label">
           <span>SOUTH ASIAN COHORTS (UNPOOLED)</span>
@@ -87,7 +79,6 @@
         </div>
       </div>
 
-      <!-- Drug + Dose Switcher -->
       <div class="dose-block">
         <div class="dose-top">
           <span class="kicker">PRESCRIBED STATIN + CLOPIDOGREL SCENARIO</span>
@@ -99,10 +90,8 @@
         <div class="dose-btns" id="doseBtns"></div>
       </div>
 
-      <!-- Result Card -->
       <div class="result-card" id="resultCard"></div>
 
-      <!-- Quick Comparison Strip -->
       <div class="unpooled-mini">
         <div class="mini-head">
           <span class="kicker">WHY UNPOOLING MATTERS AT 80 MG ATORVASTATIN</span>
@@ -111,7 +100,6 @@
         <div class="mini-bars" id="miniBars"></div>
       </div>
 
-      <!-- Assay Modality & Economic Context -->
       <div class="econ-box">
         <div class="econ-head">
           <span class="kicker">TRANSLATIONAL CONTEXT · ASSAY MODALITY COMPARISON</span>
@@ -133,9 +121,6 @@
       </div>
     </section>
 
-    <!-- ============================================================== -->
-    <!-- RIGHT PANEL: 3D TARGETED-LOCUS & PHASING ENGINE                -->
-    <!-- ============================================================== -->
     <section class="panel">
       <div class="panel-head">
         <div>
@@ -148,12 +133,10 @@
         </div>
       </div>
 
-      <!-- 3D Viewport with Clear Built-in Color Legend -->
       <div class="viewport-box">
         <div id="threeContainer"></div>
         <div class="overlay-hint">Drag to rotate · Scroll to zoom · Click any glowing sphere</div>
 
-        <!-- Color Legend -->
         <div class="overlay-legend" id="helixLegend">
           <div class="leg-item"><span class="dot" style="background:#2dd4bf"></span><em>CYP2C19</em> (*2, *3 · Clopidogrel)</div>
           <div class="leg-item"><span class="dot" style="background:#fb7185"></span><em>SLCO1B1</em> (*5 · Atorvastatin)</div>
@@ -162,7 +145,6 @@
           <div class="leg-item hidden" id="legPhase37"><span class="dot" style="background:#fde047"></span><em>SLCO1B1</em> *37 (Moves Cis ↔ Trans)</div>
         </div>
 
-        <!-- Phasing Control Bar -->
         <div class="overlay-phase">
           <div class="phase-left">
             <span class="phase-lbl">Test Chromosome Phase (<em>SLCO1B1</em>):</span>
@@ -178,13 +160,9 @@
         </div>
       </div>
 
-      <!-- Clickable Marker Selector -->
       <div class="marker-pills" id="markerPills"></div>
-
-      <!-- Plain-Language Explanation Card -->
       <div class="marker-card" id="markerCard"></div>
 
-      <!-- 3 Clean Benchmark Metrics -->
       <div class="metric-trio">
         <div class="metric-tile">
           <span class="kicker">GUIDANCE MATCH (k=4)</span>
@@ -205,7 +183,6 @@
     </section>
   </main>
 
-  <!-- PERSISTENT SCOPE FOOTER -->
   <footer class="app-footer">
     <span>
       <strong>Computational Research Benchmark</strong> · 1000 Genomes Reference Cohort (N = 992; Frozen <code>ext-v2.0</code>) ·
@@ -214,7 +191,6 @@
     <span class="footer-ok">100% Offline · Zero External Calls</span>
   </footer>
 
-  <!-- MODAL 1: MISSING DATA AUDIT -->
   <div class="modal-bg hidden" id="missingModal">
     <div class="modal-box">
       <div class="modal-head">
@@ -244,7 +220,6 @@
     </div>
   </div>
 
-  <!-- MODAL 2: STATISTICAL PROVENANCE -->
   <div class="modal-bg hidden" id="evidenceModal">
     <div class="modal-box">
       <div class="modal-head">
