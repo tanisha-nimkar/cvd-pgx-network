@@ -1,0 +1,24 @@
+{
+  "tool": "PGxEvidence",
+  "version": "0.1.0",
+  "disclaimer": "Research interpretation auditor only; not a clinical decision-support system.",
+  "timestamp_utc": "2026-12-10T15:57:01.758424+00:00",
+  "command": "audit",
+  "policy_id": "audit-only",
+  "vcf_path": "data/processed/extension/full_mode1_strict.vcf.bgz",
+  "vcf_sha256": "69563cb5391ddbaf955d7856121b5050d1d34fb49a31a6de28bea8548209b0e1",
+  "vcf_meta": {
+    "fileformat": "VCFv4.2",
+    "vcf_type": "gvcf",
+    "sample_count": 992,
+    "format_fields": [
+      "GT"
+    ]
+  },
+  "fasta_path": "tools/pharmcat-3.4.0/reference.fna.bgz",
+  "fasta_sha256": "deferred_large_fasta_use_fai",
+  "required_sites_path": "audit_ledger/required_sites_grch38.tsv",
+  "required_sites_sha256": "90acafe77a44bdcacccd71ba8cb2405cbce8e2fcfb7f8c4ead868bf346e9a81b",
+  "mask_bed_path": "data/raw/extension/20160622.allChr.mask.bed",
+  "mask_bed_sha256": "c40df20a1f55dca85152985bdd52e5a27857b317c18193a24dbae860d2c5b46f"
+}

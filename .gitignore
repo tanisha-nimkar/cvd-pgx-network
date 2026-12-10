@@ -38,3 +38,6 @@ data/processed/extension/
 *.fa.fai
 pharmcat.log
 *.log
+
+# PGxEvidence generated large TSV outputs
+results/pgxevidence_v01/*/*.tsv

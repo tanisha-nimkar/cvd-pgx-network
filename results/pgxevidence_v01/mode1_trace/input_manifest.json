@@ -1,0 +1,12 @@
+{
+  "tool": "PGxEvidence",
+  "version": "0.1.0",
+  "disclaimer": "Research interpretation auditor only; not a clinical decision-support system.",
+  "timestamp_utc": "2026-12-10T15:57:04.985281+00:00",
+  "command": "trace",
+  "policy_id": "audit-only",
+  "audit_dir": "results/pgxevidence_v01/mode1_audit",
+  "pharmcat_tsv": "results/extension/qc/pharmcat_calls_mode1_strict.tsv",
+  "caller_version": "PharmCAT-3.4.0",
+  "clopidogrel_context": "ACS_PCI"
+}

@@ -1,0 +1,11 @@
+{
+  "tool": "PGxEvidence",
+  "version": "0.1.0",
+  "disclaimer": "Research interpretation auditor only; not a clinical decision-support system.",
+  "timestamp_utc": "2026-12-10T15:57:05.488670+00:00",
+  "command": "simulate-reference-assignment",
+  "policy_id": "resource-mask-provisional",
+  "warning": "PROVISIONAL SCENARIO ONLY: reference_assumed reflects a resource-level mask assumption, NOT verified sample-level genotype coverage or read support.",
+  "source_audit_dir": "results/pgxevidence_v01/mode1_audit",
+  "sites_marked_reference_assumed": 29760
+}
