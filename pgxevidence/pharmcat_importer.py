@@ -76,10 +76,13 @@ def run_pharmcat_trace(
 
         is_unc = bool(r.get("Is_Uncalled", False))
         is_amb = bool(r.get("Is_Top_Ambiguous", False))
+        pheno_str = str(r.get("Phenotype", "")).strip()
         if is_unc and (n_abs + n_noc) == 0:
             amb_reason = "unassigned_or_uncallable_allele_complete_sites"
         elif is_unc:
             amb_reason = "incomplete_site_evidence_or_uncallable"
+        elif pheno_str in ("Indeterminate", "No Result", "Unknown"):
+            amb_reason = "indeterminate_phenotype_uncertain_allele_function"
         elif is_amb:
             amb_reason = "multi_candidate_diplotype"
         elif n_ass > 0:

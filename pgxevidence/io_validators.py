@@ -99,7 +99,7 @@ def inspect_vcf_header(vcf_path: Path) -> dict:
         for line in fh:
             if line.startswith("##fileformat="):
                 fileformat = line.strip().split("=", 1)[1]
-            elif line.startswith("##ALT=<ID=NON_REF") or "<ID=END," in line:
+            elif line.startswith("##ALT=<ID=NON_REF") or line.startswith("##ALT=<ID=<NON_REF>") or line.startswith("##GVCFBlock"):
                 has_non_ref = True
             elif line.startswith("##FORMAT=<ID="):
                 fid = line.split("ID=", 1)[1].split(",", 1)[0]

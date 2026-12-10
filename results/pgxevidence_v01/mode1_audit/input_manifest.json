@@ -2,14 +2,14 @@
   "tool": "PGxEvidence",
   "version": "0.1.0",
   "disclaimer": "Research interpretation auditor only; not a clinical decision-support system.",
-  "timestamp_utc": "2026-12-10T15:57:01.758424+00:00",
+  "timestamp_utc": "2026-12-10T16:10:59.033008+00:00",
   "command": "audit",
   "policy_id": "audit-only",
   "vcf_path": "data/processed/extension/full_mode1_strict.vcf.bgz",
   "vcf_sha256": "69563cb5391ddbaf955d7856121b5050d1d34fb49a31a6de28bea8548209b0e1",
   "vcf_meta": {
     "fileformat": "VCFv4.2",
-    "vcf_type": "gvcf",
+    "vcf_type": "multi_sample_vcf",
     "sample_count": 992,
     "format_fields": [
       "GT"
