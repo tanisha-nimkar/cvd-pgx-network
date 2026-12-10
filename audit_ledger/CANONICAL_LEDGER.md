@@ -71,3 +71,11 @@
 - **Part 1 (Dual-gene evaluability heterogeneity):** $\chi^2 = 4.236, p = 0.3750$ (no statistically significant callability bias across cohorts).
 - **Part 2 (Standalone `SLCO1B1` 80 mg heterogeneity, `N = 445`):** $\chi^2 = 4.024, p = 0.4028$ (non-significant).
 - **Part 3 (Dual 80 mg heterogeneity, `N = 431`):** $\chi^2 = 6.706, p = 0.1523$ (non-significant omnibus; descriptive spread ranges from `0.00%` in GIH [`0/86`] to `7.87%` in ITU [`7/89`], with nominal pairwise Fisher $p = 0.0139$ not surviving 10-pair multiplicity correction).
+
+## 7. Gate 2 Remote CRAM Read-Level Pilot Decision (`NO-GO`)
+- **Pilot Samples Tested:** `NA12878`, `HG03713`, `NA20845` (remote EBI HTTPS `.cram` streaming across the 2 tight gene spans `chr10:94762755-94852914` and `chr12:21141575-21239145`).
+- **Observed Failures:**
+  - `NA12878`: `Connection refused` after 3 `libcurl` retries (`4.3s`).
+  - `NA20845`: `Could not retrieve index file` (`.crai`) after retries (`14.1s`).
+  - `HG03713`: `sequence "chr10" not found` (`20.7s`).
+- **Formal Gate Decision:** **`NO-GO`** for remote CRAM Mode 3 execution in `v0.1`. Mode 2 remains strictly labelled as a **provisional resource-mask reference-assignment scenario** (`reference_assumed`), not sample-level read-verified genotype accuracy. Read-level auditing (`audit-reads`) is deferred to `v0.3` with local/HPC CRAM or gVCF access.

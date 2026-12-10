@@ -23,3 +23,23 @@ snakemake --cores 1
 - Verification: Clean-clone replication passed (100% top-10 candidate variant recovery)
 - Git Tag: week12-frozen
 - License: MIT Open Academic License
+
+---
+
+## PGxEvidence v0.1 — Audit-Only Evidence-Provenance Extension
+
+> **Core Principle:** A pharmacogenomic recommendation is only as interpretable as the genetic evidence supporting it. `PGxEvidence` makes that evidence visible, traceable, and auditable — from individual genomic positions to cardiovascular medication guidelines.
+
+- **Scope:** Audit-only research software prototype for `CYP2C19` (clopidogrel), `SLCO1B1` (atorvastatin, rosuvastatin), and `ABCG2` (rosuvastatin; explicit `no_recommendation` for atorvastatin) under 2022 CPIC guidelines on GRCh38.
+- **Frozen Round 1 Baseline Tag:** `v1.0-round1-baseline`
+- **Active Extension Branch:** `extension/pgx-evidence`
+- **Technical Specification:** [`docs/PGXEVIDENCE_SPEC.md`](docs/PGXEVIDENCE_SPEC.md)
+- **Verified Numbers & Reconciled Denominators:** [`audit_ledger/CANONICAL_LEDGER.md`](audit_ledger/CANONICAL_LEDGER.md)
+
+### Quickstart
+```bash
+conda activate cvd-pgx-ext
+pip install -e . --no-build-isolation --no-deps
+pytest -v
+pgxevidence --help
+```
