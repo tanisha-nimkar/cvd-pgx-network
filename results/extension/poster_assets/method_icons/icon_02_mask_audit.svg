@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 190" width="360" height="190">
+  <defs>
+    <style>text { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif; }</style>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0B3D3E"/>
+    </marker>
+    <marker id="arr-crim" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#BE123C"/>
+    </marker>
+    <marker id="arr-mid" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+  </defs>
+  <rect x="14" y="42" width="248" height="82" rx="10" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.6"/>
+  <text x="138" y="32" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0B3D3E">GRCh38 STRICT ACCESSIBILITY MASK</text>
+  <rect x="272" y="42" width="74" height="82" rx="10" fill="#FFF1F2" stroke="#BE123C" stroke-width="1.6" stroke-dasharray="4 3"/>
+  <text x="309" y="32" text-anchor="middle" font-size="10" font-weight="800" fill="#BE123C">OUTSIDE MASK</text>
+  <rect x="20" y="75" width="320" height="16" rx="8" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1.2"/>
+  <line x1="26.0" y1="62" x2="26.0" y2="104" stroke="#0D9488" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="33.9" y1="62" x2="33.9" y2="104" stroke="#0D9488" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="41.7" y1="62" x2="41.7" y2="104" stroke="#0D9488" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="49.6" y1="62" x2="49.6" y2="104" stroke="#0D9488" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="57.4" y1="62" x2="57.4" y2="104" stroke="#0D9488" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="65.3" y1="62" x2="65.3" y2="104" stroke="#0D9488" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="73.2" y1="62" x2="73.2" y2="104" stroke="#0D9488" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="81.0" y1="62" x2="81.0" y2="104" stroke="#0D9488" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="88.9" y1="62" x2="88.9" y2="104" stroke="#0D9488" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="96.8" y1="62" x2="96.8" y2="104" stroke="#0D9488" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="104.6" y1="62" x2="104.6" y2="104" stroke="#0D9488" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="112.5" y1="62" x2="112.5" y2="104" stroke="#0D9488" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="120.3" y1="62" x2="120.3" y2="104" stroke="#0D9488" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="128.2" y1="62" x2="128.2" y2="104" stroke="#0D9488" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="136.1" y1="62" x2="136.1" y2="104" stroke="#0D9488" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="143.9" y1="62" x2="143.9" y2="104" stroke="#0D9488" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="151.8" y1="62" x2="151.8" y2="104" stroke="#0D9488" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="159.7" y1="62" x2="159.7" y2="104" stroke="#0D9488" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="167.5" y1="62" x2="167.5" y2="104" stroke="#0D9488" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="175.4" y1="62" x2="175.4" y2="104" stroke="#0D9488" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="183.2" y1="62" x2="183.2" y2="104" stroke="#0D9488" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="191.1" y1="62" x2="191.1" y2="104" stroke="#0D9488" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="199.0" y1="62" x2="199.0" y2="104" stroke="#0D9488" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="206.8" y1="62" x2="206.8" y2="104" stroke="#0D9488" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="214.7" y1="62" x2="214.7" y2="104" stroke="#0D9488" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="222.6" y1="62" x2="222.6" y2="104" stroke="#0D9488" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="230.4" y1="62" x2="230.4" y2="104" stroke="#0D9488" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="238.3" y1="62" x2="238.3" y2="104" stroke="#0D9488" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="246.1" y1="62" x2="246.1" y2="104" stroke="#0D9488" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="254.0" y1="62" x2="254.0" y2="104" stroke="#0D9488" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="285" y1="60" x2="285" y2="106" stroke="#BE123C" stroke-width="3.6" stroke-linecap="round"/>
+  <line x1="301" y1="60" x2="301" y2="106" stroke="#BE123C" stroke-width="3.6" stroke-linecap="round"/>
+  <line x1="317" y1="60" x2="317" y2="106" stroke="#BE123C" stroke-width="3.6" stroke-linecap="round"/>
+  <line x1="333" y1="60" x2="333" y2="106" stroke="#BE123C" stroke-width="3.6" stroke-linecap="round"/>
+  <rect x="34" y="136" width="208" height="36" rx="8" fill="#0B3D3E"/>
+  <text x="138" y="151" text-anchor="middle" font-size="10.5" font-weight="800" fill="#FFFFFF">30 Accessible Sites → 0|0</text>
+  <text x="138" y="165" text-anchor="middle" font-size="9" fill="#99F6E4">Reference-filled (zero alt calls)</text>
+  <rect x="256" y="136" width="92" height="36" rx="8" fill="#BE123C"/>
+  <text x="302" y="151" text-anchor="middle" font-size="10.5" font-weight="800" fill="#FFFFFF">4 Sites → ./.</text>
+  <text x="302" y="165" text-anchor="middle" font-size="9" fill="#FFE4E6">Retained no-call</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 190" width="360" height="190">
+  <defs>
+    <style>text { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif; }</style>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0B3D3E"/>
+    </marker>
+    <marker id="arr-crim" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#BE123C"/>
+    </marker>
+    <marker id="arr-mid" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+  </defs>
+  <rect x="12" y="14" width="122" height="162" rx="12" fill="#F0FDFA" stroke="#99D5CE" stroke-width="1.6"/>
+  <g transform="translate(73, 76) rotate(-32)">
+    <rect x="-42" y="-17" width="84" height="34" rx="17" fill="#FFFFFF" stroke="#0B3D3E" stroke-width="2.2"/>
+    <path d="M 0 -17 L 25 -17 A 17 17 0 0 1 25 17 L 0 17 Z" fill="#115E59"/>
+    <path d="M -25 -17 L 0 -17 L 0 17 L -25 17 A 17 17 0 0 1 -25 -17 Z" fill="#CCFBF1"/>
+    <line x1="0" y1="-17" x2="0" y2="17" stroke="#0B3D3E" stroke-width="2"/>
+    <rect x="-29" y="-10" width="22" height="5" rx="2.5" fill="#FFFFFF" opacity="0.75"/>
+  </g>
+  <text x="73" y="136" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0B3D3E">Same Genomes</text>
+  <text x="73" y="151" text-anchor="middle" font-size="9" font-weight="600" fill="#475569">Clopidogrel +</text>
+  <text x="73" y="163" text-anchor="middle" font-size="9" font-weight="600" fill="#475569">Atorvastatin Dose</text>
+  <rect x="146" y="14" width="202" height="162" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+  <line x1="166" y1="142" x2="332" y2="142" stroke="#94A3B8" stroke-width="1.6"/>
+  <rect x="180" y="128" width="44" height="14" rx="4" fill="#94A3B8"/>
+  <text x="202" y="122" text-anchor="middle" font-size="11" font-weight="800" fill="#475569">0.46%</text>
+  <text x="202" y="159" text-anchor="middle" font-size="10.5" font-weight="800" fill="#334155">40 mg</text>
+  <rect x="272" y="48" width="44" height="94" rx="5" fill="#BE123C"/>
+  <text x="294" y="40" text-anchor="middle" font-size="12" font-weight="800" fill="#BE123C">4.87%</text>
+  <text x="294" y="159" text-anchor="middle" font-size="10.5" font-weight="800" fill="#BE123C">80 mg</text>
+  <path d="M 206 108 Q 226 64 264 56" fill="none" stroke="#BE123C" stroke-width="2.4" marker-end="url(#arr-crim)"/>
+  <rect x="172" y="46" width="70" height="32" rx="7" fill="#FFF1F2" stroke="#FECDD3" stroke-width="1.4"/>
+  <text x="207" y="61" text-anchor="middle" font-size="11.5" font-weight="800" fill="#BE123C">10.6× Jump</text>
+  <text x="207" y="73" text-anchor="middle" font-size="8.2" font-weight="700" fill="#881337">p = 5.38e-5</text>
+</svg>

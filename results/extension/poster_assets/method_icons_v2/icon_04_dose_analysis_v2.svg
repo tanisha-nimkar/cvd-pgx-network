@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 220" width="420" height="220">
+  <defs>
+    <marker id="i4_arr_dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9.5 5 L 0 8.8 z" fill="#0B3D3E"/>
+    </marker>
+    <marker id="i4_arr_crim" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9.5 5 L 0 8.8 z" fill="#BE123C"/>
+    </marker>
+    <linearGradient id="i4_g_dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#135D5E"/><stop offset="100%" stop-color="#083233"/>
+    </linearGradient>
+    <linearGradient id="i4_g_teal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#14B8A6"/><stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <linearGradient id="i4_g_crim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E11D48"/><stop offset="100%" stop-color="#9F1239"/>
+    </linearGradient>
+    <linearGradient id="i4_g_cyl" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#94A3B8"/>
+      <stop offset="28%" stop-color="#F8FAFC"/>
+      <stop offset="65%" stop-color="#CBD5E1"/>
+      <stop offset="100%" stop-color="#64748B"/>
+    </linearGradient>
+    <linearGradient id="i4_cap_teal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2DD4BF"/>
+      <stop offset="35%" stop-color="#0F766E"/>
+      <stop offset="100%" stop-color="#062C2D"/>
+    </linearGradient>
+    <linearGradient id="i4_cap_wht" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#94A3B8"/>
+    </linearGradient>
+    <linearGradient id="i4_bar_gr" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#94A3B8"/><stop offset="100%" stop-color="#64748B"/>
+    </linearGradient>
+  </defs>
+  <rect x="14" y="19" width="144" height="188" rx="12" fill="#0F172A" opacity="0.06"/>
+  <rect x="12" y="16" width="144" height="188" rx="12" fill="#F8FDFC" stroke="#A7DDD6" stroke-width="1.4"/>
+  <ellipse cx="84" cy="122" rx="44" ry="8" fill="#0B3D3E" opacity="0.14"/>
+  <g transform="translate(84, 82) rotate(-28)">
+    <path d="M 0 -20 L 28 -20 A 20 20 0 0 1 28 20 L 0 20 Z" fill="url(#i4_cap_teal)"/>
+    <path d="M -28 -20 L 0 -20 L 0 20 L -28 20 A 20 20 0 0 1 -28 -20 Z" fill="url(#i4_cap_wht)"/>
+    <rect x="-48" y="-20" width="96" height="40" rx="20" fill="none" stroke="#0B3D3E" stroke-width="1.6"/>
+    <line x1="0" y1="-20" x2="0" y2="20" stroke="#0B3D3E" stroke-width="1.4" opacity="0.6"/>
+    <rect x="-34" y="-13" width="66" height="6" rx="3" fill="#FFFFFF" opacity="0.55"/>
+  </g>
+  <text x="84" y="152" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="800" font-style="normal" fill="#0B3D3E">Same SAS Genomes</text>
+  <text x="84" y="168" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="8.6" font-weight="700" font-style="normal" fill="#334155">Clopidogrel + Atorvastatin</text>
+  <text x="84" y="182" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="8.0" font-weight="600" font-style="normal" fill="#64748B">N = 431 Phenotype-Callable</text>
+  <rect x="172" y="19" width="238" height="188" rx="12" fill="#0F172A" opacity="0.06"/>
+  <rect x="170" y="16" width="238" height="188" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+  <text x="289" y="34" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="9.0" font-weight="800" font-style="normal" fill="#0B3D3E">DUAL-THERAPY ALERT RATE (SAS)</text>
+  <line x1="204" y1="162" x2="390" y2="162" stroke="#64748B" stroke-width="1.4"/>
+  <line x1="204" y1="162" x2="204" y2="48" stroke="#64748B" stroke-width="1.4"/>
+  <line x1="204" y1="126" x2="390" y2="126" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="204" y1="90"  x2="390" y2="90"  stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="204" y1="54"  x2="390" y2="54"  stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="198" y="165" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="8" font-weight="600" font-style="normal" fill="#64748B">0%</text>
+  <text x="198" y="129" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="8" font-weight="600" font-style="normal" fill="#64748B">2.5%</text>
+  <text x="198" y="93" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="8" font-weight="600" font-style="normal" fill="#64748B">5%</text>
+  <text x="198" y="57" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="8" font-weight="600" font-style="normal" fill="#64748B">7.5%</text>
+  <rect x="228" y="153" width="46" height="9" rx="3" fill="url(#i4_bar_gr)"/>
+  <line x1="251" y1="138" x2="251" y2="160" stroke="#334155" stroke-width="1.3"/>
+  <line x1="245" y1="138" x2="257" y2="138" stroke="#334155" stroke-width="1.3"/>
+  <text x="251" y="132" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="800" font-style="normal" fill="#475569">0.46%</text>
+  <text x="251" y="178" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="800" font-style="normal" fill="#334155">40 mg</text>
+  <text x="251" y="191" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="8" font-weight="600" font-style="normal" fill="#64748B">(2 / 431)</text>
+  <rect x="322" y="92" width="46" height="70" rx="5" fill="url(#i4_g_crim)"/>
+  <line x1="345" y1="57" x2="345" y2="116" stroke="#881337" stroke-width="1.6"/>
+  <line x1="338" y1="57" x2="352" y2="57" stroke="#881337" stroke-width="1.6"/>
+  <line x1="338" y1="116" x2="352" y2="116" stroke="#881337" stroke-width="1.6"/>
+  <text x="345" y="51" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="800" font-style="normal" fill="#BE123C">4.87%</text>
+  <text x="345" y="178" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="10.5" font-weight="800" font-style="normal" fill="#BE123C">80 mg</text>
+  <text x="345" y="191" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="8" font-weight="600" font-style="normal" fill="#881337">(21 / 431)</text>
+  <path d="M 255 118 Q 272 78 316 86" fill="none" stroke="#BE123C" stroke-width="2.2" marker-end="url(#i4_arr_crim)"/>
+  <rect x="214" y="64" width="84" height="34" rx="8" fill="#FFF1F2" stroke="#FDA4AF" stroke-width="1.3"/>
+  <text x="256" y="79" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="11" font-weight="800" font-style="normal" fill="#BE123C">10.6× Jump</text>
+  <text x="256" y="92" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" font-size="7.6" font-weight="700" font-style="normal" fill="#881337">OR 10.99 · p=5.4e-5</text>
+</svg>

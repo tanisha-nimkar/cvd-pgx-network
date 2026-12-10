@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 472" width="1000" height="472">
+  <defs>
+    <linearGradient id="t1_hdr" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#072D2E"/><stop offset="100%" stop-color="#115E59"/>
+    </linearGradient>
+    <linearGradient id="t1_curve" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#64748B"/>
+      <stop offset="38%" stop-color="#E11D48"/>
+      <stop offset="100%" stop-color="#881337"/>
+    </linearGradient>
+    <linearGradient id="t1_area" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E11D48" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0.01"/>
+    </linearGradient>
+    <linearGradient id="t1_badge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF5F6"/><stop offset="100%" stop-color="#FFE4E6"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft Elevation Shadow -->
+  <rect x="12" y="18" width="976" height="446" rx="22" fill="#0B3D3E" opacity="0.05"/>
+  <rect x="12" y="13" width="976" height="446" rx="22" fill="#0B3D3E" opacity="0.06"/>
+  <rect x="12" y="8" width="976" height="452" rx="22" fill="#FFFFFF" stroke="#B8DBD7" stroke-width="2"/>
+
+  <!-- Header -->
+  <path d="M 34 8 H 966 A 22 22 0 0 1 988 30 V 62 H 12 V 30 A 22 22 0 0 1 34 8 Z" fill="url(#t1_hdr)"/>
+  <line x1="12" y1="62" x2="988" y2="62" stroke="#5EEAD4" stroke-width="2" opacity="0.5"/>
+  <text x="38" y="44" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="24" font-weight="800" fill="#FFFFFF" letter-spacing="0.5">1. DOSE ESCALATION JUMP &amp; COHORT FINGERPRINT</text>
+  <text x="962" y="43" text-anchor="end" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#99F6E4">Atorvastatin + Clopidogrel (SAS)</text>
+
+  <!-- Subtle Horizontal Baseline -->
+  <line x1="210" y1="252" x2="770" y2="252" stroke="#CBD5E1" stroke-width="1.8"/>
+
+  <!-- Shaded Exponential Surge Area -->
+  <path d="M 240 252 L 240 238 C 475 238, 560 112, 748 112 L 748 252 Z" fill="url(#t1_area)"/>
+  <!-- Thick Sweeping Surge Curve -->
+  <path d="M 240 238 C 475 238, 560 112, 748 112" fill="none" stroke="url(#t1_curve)" stroke-width="9" stroke-linecap="round"/>
+
+  <!-- Left Anchor: 40 mg (0.46%) -->
+  <circle cx="240" cy="238" r="14" fill="#64748B" stroke="#FFFFFF" stroke-width="4"/>
+  <text x="208" y="236" text-anchor="end" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="44" font-weight="800" fill="#475569">0.46%</text>
+  <rect x="86" y="246" width="120" height="32" rx="16" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="146" y="268" text-anchor="middle" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="18.5" font-weight="800" fill="#334155">40 mg</text>
+
+  <!-- Right Anchor: 80 mg (4.87%) -->
+  <circle cx="748" cy="112" r="24" fill="#BE123C" opacity="0.18"/>
+  <circle cx="748" cy="112" r="15" fill="#BE123C" stroke="#FFFFFF" stroke-width="4"/>
+  <text x="782" y="122" text-anchor="start" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="48" font-weight="800" fill="#BE123C">4.87%</text>
+  <rect x="782" y="136" width="124" height="34" rx="17" fill="#FFF1F2" stroke="#FDA4AF" stroke-width="1.8"/>
+  <text x="844" y="159" text-anchor="middle" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="19" font-weight="800" fill="#BE123C">80 mg</text>
+
+  <!-- Giant Floating 10.5x Emblem -->
+  <rect x="330" y="82" width="248" height="92" rx="18" fill="#BE123C" opacity="0.06" transform="translate(0, 4)"/>
+  <rect x="330" y="82" width="248" height="92" rx="18" fill="url(#t1_badge)" stroke="#FDA4AF" stroke-width="2"/>
+  <text x="454" y="136" text-anchor="middle" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="52" font-weight="800" fill="#BE123C">10.5×</text>
+  <text x="454" y="162" text-anchor="middle" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="17.5" font-weight="700" fill="#881337"><tspan font-style="italic">p</tspan> = 5.38 × 10⁻⁵</text>
+
+  <!-- Connecting Branch From 80 mg Down to 5-Cohort Fingerprint -->
+  <line x1="748" y1="136" x2="748" y2="294" stroke="#FDA4AF" stroke-width="2.4" stroke-dasharray="5 4"/>
+  <line x1="44" y1="296" x2="956" y2="296" stroke="#E2E8F0" stroke-width="1.8"/>
+  <rect x="242" y="280" width="516" height="32" rx="16" fill="#0B3D3E"/>
+  <text x="500" y="302" text-anchor="middle" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="17.5" font-weight="800" fill="#FFFFFF">80 mg Reference-Cohort Fingerprint · ITU vs. GIH (<tspan font-style="italic">p</tspan> = 0.0139)</text>
+
+  <!-- 5 Uniform Cohort Medallions -->
+  
+  <circle cx="132" cy="387" r="52" fill="#881337" opacity="0.13"/>
+  <circle cx="132" cy="382" r="52" fill="#881337" stroke="#881337" stroke-width="2.6"/>
+  <ellipse cx="132" cy="354" rx="30" ry="11" fill="#FFFFFF" opacity="0.18"/>
+  <text x="132" y="370" text-anchor="middle" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="21" font-weight="800" fill="#FFFFFF" letter-spacing="0.5">ITU</text>
+  <text x="132" y="405" text-anchor="middle" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="27" font-weight="800" fill="#FFFFFF">7.87%</text>
+  <text x="132" y="454" text-anchor="middle" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="18.5" font-weight="700" fill="#334155">Telugu</text>
+
+  <circle cx="316" cy="387" r="52" fill="#881337" opacity="0.13"/>
+  <circle cx="316" cy="382" r="52" fill="#AD163E" stroke="#AD163E" stroke-width="2.6"/>
+  <ellipse cx="316" cy="354" rx="30" ry="11" fill="#FFFFFF" opacity="0.18"/>
+  <text x="316" y="370" text-anchor="middle" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="21" font-weight="800" fill="#FFFFFF" letter-spacing="0.5">BEB</text>
+  <text x="316" y="405" text-anchor="middle" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="27" font-weight="800" fill="#FFFFFF">6.58%</text>
+  <text x="316" y="454" text-anchor="middle" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="18.5" font-weight="700" fill="#334155">Bengali</text>
+
+  <circle cx="500" cy="387" r="52" fill="#881337" opacity="0.13"/>
+  <circle cx="500" cy="382" r="52" fill="#CE1A45" stroke="#CE1A45" stroke-width="2.6"/>
+  <ellipse cx="500" cy="354" rx="30" ry="11" fill="#FFFFFF" opacity="0.18"/>
+  <text x="500" y="370" text-anchor="middle" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="21" font-weight="800" fill="#FFFFFF" letter-spacing="0.5">STU</text>
+  <text x="500" y="405" text-anchor="middle" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="27" font-weight="800" fill="#FFFFFF">5.49%</text>
+  <text x="500" y="454" text-anchor="middle" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="18.5" font-weight="700" fill="#334155">Tamil</text>
+
+  <circle cx="684" cy="387" r="52" fill="#881337" opacity="0.13"/>
+  <circle cx="684" cy="382" r="52" fill="#E5345B" stroke="#E5345B" stroke-width="2.6"/>
+  <ellipse cx="684" cy="354" rx="30" ry="11" fill="#FFFFFF" opacity="0.18"/>
+  <text x="684" y="370" text-anchor="middle" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="21" font-weight="800" fill="#FFFFFF" letter-spacing="0.5">PJL</text>
+  <text x="684" y="405" text-anchor="middle" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="27" font-weight="800" fill="#FFFFFF">4.49%</text>
+  <text x="684" y="454" text-anchor="middle" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="18.5" font-weight="700" fill="#334155">Punjabi</text>
+
+  
+  <circle cx="868" cy="382" r="52" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2.6" stroke-dasharray="7 5"/>
+  
+  <text x="868" y="370" text-anchor="middle" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="21" font-weight="800" fill="#475569" letter-spacing="0.5">GIH</text>
+  <text x="868" y="405" text-anchor="middle" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="27" font-weight="800" fill="#475569">0.00%</text>
+  <text x="868" y="454" text-anchor="middle" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="18.5" font-weight="700" fill="#334155">Gujarati</text>
+
+</svg>

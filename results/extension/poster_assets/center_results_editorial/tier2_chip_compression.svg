@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 268" width="1000" height="268">
+  <defs>
+    <linearGradient id="t2_hdr" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0D4F4F"/><stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+    <linearGradient id="t2_teal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#14B8A6"/><stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <marker id="t2_arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D9488"/>
+    </marker>
+  </defs>
+
+  <!-- Soft Shadow + Card -->
+  <rect x="12" y="18" width="976" height="242" rx="22" fill="#0B3D3E" opacity="0.05"/>
+  <rect x="12" y="13" width="976" height="242" rx="22" fill="#0B3D3E" opacity="0.06"/>
+  <rect x="12" y="8" width="976" height="248" rx="22" fill="#FFFFFF" stroke="#B8DBD7" stroke-width="2"/>
+
+  <!-- Header -->
+  <path d="M 34 8 H 966 A 22 22 0 0 1 988 30 V 60 H 12 V 30 A 22 22 0 0 1 34 8 Z" fill="url(#t2_hdr)"/>
+  <line x1="12" y1="60" x2="988" y2="60" stroke="#99F6E4" stroke-width="2" opacity="0.5"/>
+  <text x="38" y="42" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="24" font-weight="800" fill="#FFFFFF" letter-spacing="0.5">2. PANEL COMPRESSION TRADE-OFF</text>
+  <text x="962" y="41" text-anchor="end" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="17" font-weight="700" fill="#CCFBF1">SAS Actionability Concordance</text>
+
+  <!-- LEFT CHIP: 5-Marker Comparator -->
+  <rect x="38" y="76" width="348" height="162" rx="18" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <text x="212" y="104" text-anchor="middle" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="18.5" font-weight="800" fill="#475569" letter-spacing="0.5">5-MARKER COMPARATOR</text>
+  
+  <circle cx="86" cy="134" r="18" fill="#64748B" stroke="#CBD5E1" stroke-width="2.2"/>
+  <circle cx="86" cy="134" r="8" fill="#E2E8F0"/>
+
+  <circle cx="149" cy="134" r="18" fill="#64748B" stroke="#CBD5E1" stroke-width="2.2"/>
+  <circle cx="149" cy="134" r="8" fill="#E2E8F0"/>
+
+  <circle cx="212" cy="134" r="18" fill="#64748B" stroke="#CBD5E1" stroke-width="2.2"/>
+  <circle cx="212" cy="134" r="8" fill="#E2E8F0"/>
+
+  <circle cx="275" cy="134" r="18" fill="#64748B" stroke="#CBD5E1" stroke-width="2.2"/>
+  <circle cx="275" cy="134" r="8" fill="#E2E8F0"/>
+
+  <circle cx="338" cy="134" r="18" fill="#64748B" stroke="#CBD5E1" stroke-width="2.2"/>
+  <circle cx="338" cy="134" r="8" fill="#E2E8F0"/>
+
+  <text x="212" y="218" text-anchor="middle" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="46" font-weight="800" fill="#475569">80.98%</text>
+
+  <!-- CENTER BRIDGE: -0.07 pp + LOCO -->
+  <line x1="396" y1="134" x2="600" y2="134" stroke="#0D9488" stroke-width="4" marker-end="url(#t2_arr)"/>
+  <rect x="414" y="96" width="168" height="76" rx="16" fill="#0B3D3E"/>
+  <text x="498" y="136" text-anchor="middle" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="31" font-weight="800" fill="#FFFFFF">−0.07 pp</text>
+  <text x="498" y="160" text-anchor="middle" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="16" font-weight="700" fill="#99F6E4">−1 Marker</text>
+
+  <rect x="408" y="192" width="184" height="36" rx="18" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.6"/>
+  <text x="500" y="216" text-anchor="middle" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="17.5" font-weight="800" fill="#0B3D3E">LOCO · J = 0.87</text>
+
+  <!-- RIGHT CHIP: 4-Marker Panel (Ours) -->
+  <rect x="614" y="76" width="348" height="162" rx="18" fill="#F0FDFA" stroke="#0D9488" stroke-width="2.2"/>
+  <text x="788" y="104" text-anchor="middle" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="18.5" font-weight="800" fill="#0B3D3E" letter-spacing="0.5">4-MARKER PANEL (OURS)</text>
+  
+  <circle cx="662" cy="134" r="21" fill="#14B8A6" opacity="0.18"/>
+  <circle cx="662" cy="134" r="18" fill="url(#t2_teal)" stroke="#0B3D3E" stroke-width="2"/>
+  <circle cx="662" cy="134" r="7" fill="#CCFBF1"/>
+
+  <circle cx="725" cy="134" r="21" fill="#14B8A6" opacity="0.18"/>
+  <circle cx="725" cy="134" r="18" fill="url(#t2_teal)" stroke="#0B3D3E" stroke-width="2"/>
+  <circle cx="725" cy="134" r="7" fill="#CCFBF1"/>
+
+  <circle cx="788" cy="134" r="21" fill="#14B8A6" opacity="0.18"/>
+  <circle cx="788" cy="134" r="18" fill="url(#t2_teal)" stroke="#0B3D3E" stroke-width="2"/>
+  <circle cx="788" cy="134" r="7" fill="#CCFBF1"/>
+
+  <circle cx="851" cy="134" r="21" fill="#14B8A6" opacity="0.18"/>
+  <circle cx="851" cy="134" r="18" fill="url(#t2_teal)" stroke="#0B3D3E" stroke-width="2"/>
+  <circle cx="851" cy="134" r="7" fill="#CCFBF1"/>
+
+  <circle cx="914" cy="134" r="18" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2.4" stroke-dasharray="5 4"/>
+  <text x="914" y="140" text-anchor="middle" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="19" font-weight="800" fill="#94A3B8">−</text>
+
+  <text x="788" y="218" text-anchor="middle" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="46" font-weight="800" fill="#0B3D3E">80.91%</text>
+</svg>

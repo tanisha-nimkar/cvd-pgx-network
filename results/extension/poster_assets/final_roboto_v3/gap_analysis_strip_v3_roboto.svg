@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 922 337" width="922" height="337">
+  <defs></defs>
+
+  <rect x="2" y="2" width="918" height="333" rx="16" fill="#FFFFFF" stroke="#A8C5E8" stroke-width="2.2"/>
+  <line x1="504" y1="18" x2="504" y2="319" stroke="#A8C5E8" stroke-width="2"/>
+
+  <!-- LEFT PANEL: CATALOG GAP DUMBBELL -->
+  <g id="gap-dumbbell-panel">
+    <text x="26" y="46" font-family="Roboto, Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#2C435E">CATALOG GAP (UNCALLED)</text>
+
+    <line x1="42.0" y1="74" x2="42.0" y2="202" stroke="#64748B" stroke-width="2"/>
+    <line x1="237.5" y1="78" x2="237.5" y2="198" stroke="#D6E3F3" stroke-width="1.3" stroke-dasharray="4 4"/>
+    <line x1="432.9" y1="78" x2="432.9" y2="198" stroke="#D6E3F3" stroke-width="1.3" stroke-dasharray="4 4"/>
+    <text x="42.0" y="220" text-anchor="middle" font-family="Roboto, Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#526982">0%</text>
+    <text x="237.5" y="220" text-anchor="middle" font-family="Roboto, Arial, Helvetica, sans-serif" font-size="14.5" font-weight="500" fill="#526982">10%</text>
+    <text x="432.9" y="220" text-anchor="middle" font-family="Roboto, Arial, Helvetica, sans-serif" font-size="14.5" font-weight="500" fill="#526982">20%</text>
+
+    <line x1="42.0" y1="142" x2="480" y2="142" stroke="#D6E3F3" stroke-width="2.6"/>
+    <line x1="223.4" y1="142" x2="409.6" y2="142" stroke="#DC3545" stroke-width="8" stroke-linecap="round"/>
+
+    <!-- ~2x gap pill cleanly below span -->
+    <line x1="316.5" y1="148" x2="316.5" y2="168" stroke="#F5B7BC" stroke-width="1.8"/>
+    <rect x="267.5" y="168" width="98" height="32" rx="16" fill="#FEF2F2" stroke="#F5B7BC" stroke-width="1.6"/>
+    <text x="316.5" y="190" text-anchor="middle" font-family="Roboto, Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#DC3545">~2× gap</text>
+
+    <!-- EUR 9.28% -->
+    <circle cx="223.4" cy="142" r="13" fill="#64748B" stroke="#FFFFFF" stroke-width="3"/>
+    <text x="201.4" y="188" text-anchor="middle" font-family="Roboto, Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#64748B">EUR</text>
+    <text x="217.4" y="112" text-anchor="middle" font-family="Roboto, Arial, Helvetica, sans-serif" font-size="29" font-weight="700" fill="#64748B">9.28%</text>
+
+    <!-- SAS 18.81% -->
+    <circle cx="409.6" cy="142" r="20" fill="#DC3545" opacity="0.16"/>
+    <circle cx="409.6" cy="142" r="14" fill="#DC3545" stroke="#FFFFFF" stroke-width="3"/>
+    <text x="425.6" y="188" text-anchor="middle" font-family="Roboto, Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#DC3545">SAS</text>
+    <text x="413.6" y="112" text-anchor="middle" font-family="Roboto, Arial, Helvetica, sans-serif" font-size="31" font-weight="700" fill="#DC3545">18.81%</text>
+
+    <!-- Denominator Clarification Box (18-18.5 pt Roboto) -->
+    <rect x="24" y="236" width="460" height="82" rx="10" fill="#FEF2F2" stroke="#F5B7BC" stroke-width="1.6"/>
+    <rect x="24" y="236" width="7" height="82" rx="3.5" fill="#DC3545"/>
+    <text x="44" y="268" font-family="Roboto, Arial, Helvetica, sans-serif" font-size="18.5" font-weight="700" fill="#1F2937">Gene evaluations — NOT % individuals</text>
+    <text x="44" y="299" font-family="Roboto, Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#DC3545">Unassigned <tspan font-style="italic">CYP2C19</tspan> *40 &amp; <tspan font-style="italic">SLCO1B1</tspan> *54</text>
+  </g>
+
+  <!-- RIGHT PANEL: PHASE REMOVAL STEM PLOT -->
+  <g id="phase-shift-panel">
+    <text x="526" y="46" font-family="Roboto, Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#2C435E">PHASE REMOVAL (| → /)</text>
+
+    <line x1="590.0" y1="74" x2="590.0" y2="202" stroke="#2C435E" stroke-width="2.4"/>
+    <line x1="710.0" y1="78" x2="710.0" y2="198" stroke="#D6E3F3" stroke-width="1.3" stroke-dasharray="4 4"/>
+    <line x1="830.0" y1="78" x2="830.0" y2="198" stroke="#D6E3F3" stroke-width="1.3" stroke-dasharray="4 4"/>
+    <text x="590.0" y="220" text-anchor="middle" font-family="Roboto, Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" fill="#2C435E">0%</text>
+    <text x="710.0" y="220" text-anchor="middle" font-family="Roboto, Arial, Helvetica, sans-serif" font-size="14.5" font-weight="500" fill="#526982">1%</text>
+    <text x="830.0" y="220" text-anchor="middle" font-family="Roboto, Arial, Helvetica, sans-serif" font-size="14.5" font-weight="500" fill="#526982">2%</text>
+
+    <!-- SAS 0.00% -->
+    <text x="572" y="122" text-anchor="end" font-family="Roboto, Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#1F2937">SAS</text>
+    <circle cx="590.0" cy="115" r="11.5" fill="#FFFFFF" stroke="#2563EB" stroke-width="3.6"/>
+    <text x="612.0" y="125" font-family="Roboto, Arial, Helvetica, sans-serif" font-size="31" font-weight="700" fill="#2563EB">0.00%</text>
+    <text x="712.0" y="123" font-family="Roboto, Arial, Helvetica, sans-serif" font-size="18" font-weight="500" fill="#526982">(no shifts)</text>
+
+    <!-- EUR 1.59% -->
+    <text x="572" y="182" text-anchor="end" font-family="Roboto, Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#526982">EUR</text>
+    <line x1="590.0" y1="175" x2="780.8" y2="175" stroke="#DC3545" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="780.8" cy="175" r="12" fill="#DC3545" stroke="#FFFFFF" stroke-width="2.6"/>
+    <text x="800.8" y="185" font-family="Roboto, Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#DC3545">1.59%</text>
+
+    <!-- Takeaway Box (18-18.5 pt Roboto) -->
+    <rect x="526" y="236" width="372" height="82" rx="10" fill="#EFF6FF" stroke="#A8C5E8" stroke-width="1.6"/>
+    <rect x="526" y="236" width="7" height="82" rx="3.5" fill="#2563EB"/>
+    <text x="546" y="268" font-family="Roboto, Arial, Helvetica, sans-serif" font-size="18.5" font-weight="700" fill="#1F2937">CPIC scoring buffers SAS swaps</text>
+    <text x="546" y="299" font-family="Roboto, Arial, Helvetica, sans-serif" font-size="18" font-weight="500" fill="#526982">Supports unphased PCR panels</text>
+  </g>
+</svg>
